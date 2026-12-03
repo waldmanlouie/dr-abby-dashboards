@@ -1,101 +1,101 @@
 {
  "schema": 1,
- "date": "2026-12-02",
- "generated_at": "2026-12-02T06:23:05-05:00",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T06:28:06-05:00",
  "generated_by": "briefing-build v3.0.0 (Dashboards/briefing-build.md)",
- "signals_generated_at": "2026-12-02T11:22:19Z",
- "stitch_generated_at": "2026-12-02T11:22:29Z",
- "source_extract": "2026-11-30T10:15:16Z",
- "meta_notes": "FEEDS: Excel files re-dropped at 12/2 11:20Z, but both builders still report the SAME 11/30 10:15Z trending extract and identical stitch-pool view counts (scrape not refreshed — ages only advanced). Themes, receipts, her_wins and menu carry the 11/30 interpretation (views/ages as of that extract — real ages ~2d older); corpus fit unchanged (no new topics to query). STITCHES: every item re-aged (+~1d; views as of the 11/30 scrape), heat and 'rising' rescored honestly; shortlist now 3 — moved to more_stitches as no longer rising (≥4d): @dermiyo.skin; more_stitches rows >7d old dropped from the window. Guarantee sweep re-run against the current pool: 0 unsurfaced in-lane guaranteed rows; pure-hairstyling viral rows still excluded (no derm claim). NEWS: 3 searches; no new verifiable <48h derm story found (only monthly recaps — excluded as recaps). Carried the 3 dateline-verified items, re-aged: AI-app study (Dec 1 → 1d), Sol-Gel Gorlin phase 3 (Nov 30 → 2d), UK anzu-cel (Nov 27 → 5d). TIME: fired ~6:22 AM ET; tight vs 6:50 cron but no ladder cuts needed (no new feed data to interpret). Shortlist is thin because the scrape is 2 days stale — if a fresh scrape lands, re-run the build.",
+ "signals_generated_at": "2026-12-03T11:21:50Z",
+ "stitch_generated_at": "2026-12-03T11:22:00Z",
+ "source_extract": "2026-12-02T10:15:14Z",
+ "meta_notes": "FEEDS: fresh — trending extract 12/2 10:15Z (first new extract since 11/30) and a fresh stitch scrape (40 kept of 192); full re-interpretation today. Today's Excel drop had not landed when the run started (Excel files still stamped 12/2 11:20Z) — views are as of the 12/2 extract. NEWS: 3 searches; no new dateline-verifiable derm story <48h (Dec 2 coverage of AI skin-cancer apps is the same Dec 1 study); FDA Rinvoq-for-vitiligo approval (Nov 21–24) excluded as >7d. Carried 3 dateline-verified items, re-aged. STITCH LANE CALLS: pure hairstyling/haircut and non-derm viral rows excluded (lucy_seitz bob, lexierainbolt, jmmfteeww, sumarroslilja, user102761070, adstring, daniellecohn, amazon giveaway, #actionsceneedits); hair-colour clips surfaced as borderline per prior practice; more_stitches cap extended to keep every guaranteed in-lane/borderline wave.",
  "themes": [
   {
-   "name": "Winter barrier & moisturizer wave — YOUR wet-wraps eczema hack just went superviral (IG 388K in 1.4d, 5% breakout, ♥ gold follower magnet, top-1% engagement) inside the day's biggest wave: @draleksandrabrown's 'Cicaplast Balm B5 — best uses' is still climbing (IG 1.91M in 2.0d, superviral, 1% breakout, 61.8×; TT twin 204K in 1.6d, 3%, 70.0×), with @dermguru's 'I hate lotion too — 4 hacks' (TT 256K in 2.0d, ♥ silver)",
+   "name": "Winter barrier & moisturizer wave — @draleksandrabrown's 'Cicaplast Balm B5 — best uses' is the day's top signal (IG 2.16M in 4.0d (superviral, 1%, 69.9×); TT twin 357K in 3.6d (viral, 3%, 121.5×) — a 121× monster), with @dermguru's 'I hate lotion too — 4 hacks' (TT 292K in 4.0d (viral, 9.0×)) and YOUR wet-wraps eczema hack riding it (IG 415K in 3.4d (viral, 4.3×))",
    "heat": 3,
-   "receipt": "(IG) YOURS wet wraps 388K in 1.4d (superviral, 5%, ♥ gold) · (IG) @draleksandrabrown Cicaplast 1.91M in 2.0d (superviral, 1%, 61.8×) · (TT) Cicaplast twin 204K in 1.6d (viral, 3%, 70.0×) · (TT) @dermguru lotion hacks 256K in 2.0d (viral, ♥ silver)",
+   "receipt": "(IG) @draleksandrabrown Cicaplast 2.16M in 4.0d (superviral, 1%, 69.9×) · (TT) twin 357K in 3.6d (viral, 3%, 121.5×) · (IG) YOURS wet wraps 415K in 3.4d (viral, 4.3×) · (TT) @dermguru lotion hacks 292K in 4.0d (viral, 9.0×)",
    "videos": [
-    {
-     "author": "@abby.waldmanmd",
-     "platform": "IG",
-     "views": 387752,
-     "views_hr": 11542,
-     "tier": "superviral",
-     "x_baseline": 4.0,
-     "breakout": "5%",
-     "growth": "gold",
-     "eng_top": 1,
-     "age_days": 1.4,
-     "duration_s": 49,
-     "caption": "Do you already understand this dermatologist hack for eczema? Wet wraps have been recommended for ages for moderate to severe eczema. Apply a thick moisturizer and ointment (or prescription topical if",
-     "url": "https://www.instagram.com/p/DgT6G7QvQw3/",
-     "is_abby": true,
-     "comments": 90,
-     "early": true,
-     "sponsored": false
-    },
     {
      "author": "@draleksandrabrown",
      "platform": "IG",
-     "views": 1905567,
-     "views_hr": 40915,
+     "views": 2164217,
+     "views_hr": 22884,
      "tier": "superviral",
-     "x_baseline": 61.8,
+     "x_baseline": 69.9,
      "breakout": "1%",
      "growth": null,
      "eng_top": null,
-     "age_days": 2.0,
+     "age_days": 4.0,
      "duration_s": 49,
      "caption": "I love La Roche-Posay Cicaplast Balm B5, but I think a lot of people are missing out on some of its best uses. And no, just because it's thick doesn't mean it's automatically going to clog your pores.",
      "url": "https://www.instagram.com/p/DgSiyZJR6-g/",
      "is_abby": false,
-     "comments": 261,
-     "early": true,
+     "comments": 306,
+     "early": false,
      "sponsored": false
     },
     {
      "author": "@draleksandrabrown",
      "platform": "TT",
-     "views": 204500,
-     "views_hr": 5358,
+     "views": 356700,
+     "views_hr": 4140,
      "tier": "viral",
-     "x_baseline": 70.0,
+     "x_baseline": 121.5,
      "breakout": "3%",
      "growth": null,
      "eng_top": null,
-     "age_days": 1.6,
+     "age_days": 3.6,
      "duration_s": 49,
      "caption": "I love La Roche-Posay Cicaplast Balm B5, but I think a lot of people are missing out on some of its best uses. And no, just because it's thick doesn't mean it's automatically going to clog your pores.",
      "url": "https://www.tiktok.com/@draleksandrabrown/video/7713025348241329422",
      "is_abby": false,
-     "comments": 68,
-     "early": true,
+     "comments": 116,
+     "early": false,
+     "sponsored": false
+    },
+    {
+     "author": "@abby.waldmanmd",
+     "platform": "IG",
+     "views": 414826,
+     "views_hr": 5084,
+     "tier": "viral",
+     "x_baseline": 4.3,
+     "breakout": null,
+     "growth": null,
+     "eng_top": null,
+     "age_days": 3.4,
+     "duration_s": 49,
+     "caption": "Do you already understand this dermatologist hack for eczema? Wet wraps have been recommended for ages for moderate to severe eczema. Apply a thick moisturizer and ointment (or prescription topical if",
+     "url": "https://www.instagram.com/p/DgT6G7QvQw3/",
+     "is_abby": true,
+     "comments": 95,
+     "early": false,
      "sponsored": false
     },
     {
      "author": "@dermguru",
      "platform": "TT",
-     "views": 256000,
-     "views_hr": 5375,
+     "views": 291800,
+     "views_hr": 3051,
      "tier": "viral",
-     "x_baseline": 8.0,
+     "x_baseline": 9.0,
      "breakout": null,
-     "growth": "silver",
-     "eng_top": 46,
-     "age_days": 2.0,
+     "growth": null,
+     "eng_top": null,
+     "age_days": 4.0,
      "duration_s": 80,
      "caption": "i kind of hate lotion too tbh but here’s 4 hacks I swear by as a derm for hydrated smooth and glowing body skin. Hope this helps @whosthatgirllllllllllll #bodylotion #dermtok #greenscreen #greenscreen",
      "url": "https://www.tiktok.com/@dermguru/video/7713213200904277279",
      "is_abby": false,
-     "comments": 206,
+     "comments": 323,
      "early": false,
      "sponsored": false
     }
    ],
    "her_coverage": {
     "status": "green",
-    "summary": "Covered this week — your wet-wraps hack (IG 388K in 1.4d, superviral, ♥ gold) and eczema home-care basics (IG 119K in 1.9d); deep corpus: 'how to cure itchy winter skin' (YT Jan 2024, 32.9K; TT twin 14.5K) — thick cream or ointment first. No Cicaplast-specific position on camera (corpus re-checked today)",
+    "summary": "Covered this week — your wet-wraps hack (IG 415K in 3.4d (viral, 4.3×)) and eczema home-care basics (IG 134K in 3.9d); deep corpus: 'how to cure itchy winter skin' (YT 2024) — thick cream or ointment first. No Cicaplast-specific position on camera (re-checked today)",
     "links": [
      {
-      "label": "her wet-wraps eczema hack · 388K (IG)",
+      "label": "her wet-wraps eczema hack · 415K (IG)",
       "url": "https://www.instagram.com/p/DgT6G7QvQw3/"
      },
      {
@@ -104,14 +104,9 @@
      }
     ]
    },
-   "corpus_position": "\"So the first tip is moisturize with a thick cream or ointment. That cream or ointment should be so thick that when you turn it upside down, it holds its form, it doesn't fall out.\" (itchy winter skin, YT 2024) · \"always using moisturizer, the thicker, the better\" (skin-type guide, YT 2024)",
-   "winning_length": "49–80s hack/explainer (Cicaplast 49s, your wet wraps 49s, lotion hacks 80s) — the 49s 'best uses' list is today's winning shape",
+   "corpus_position": "\"So the first tip is moisturize with a thick cream or ointment. That cream or ointment should be so thick that when you turn it upside down, it holds its form, it doesn't fall out.\" (itchy winter skin, YT 2024) · \"always using moisturizer, the thicker, the better ingredients you're going to look for are ceramides, squalene, hyaluronic acid, and urea\" (skin-type guide, YT 2024)",
+   "winning_length": "49–80s 'best uses'/hacks list (Cicaplast 49s both platforms, your wet wraps 49s, lotion hacks 80s)",
    "angles": [
-    {
-     "text": "wet wraps step by step: who should NOT try them",
-     "grounded": "needs her take",
-     "source": "feed"
-    },
     {
      "text": "the upside-down test: is your moisturizer thick enough?",
      "grounded": "yes",
@@ -121,50 +116,291 @@
      "text": "rank ointment vs cream vs lotion for cracked winter skin",
      "grounded": "yes",
      "source": "corpus"
+    },
+    {
+     "text": "wet wraps step by step: who should NOT try them",
+     "grounded": "needs her take",
+     "source": "feed"
     }
    ],
    "stitch_refs": []
   },
   {
-   "name": "Hair shine, growth & hair loss — @bambidoesbeauty's drugstore shiny-hair clip (Color Wow) is the fresh breakout (TT 817K in 0.8d, superviral, 3%, ♥ silver), @dermatologysurgeon 'is minoxidil forever?' keeps climbing (IG 1.26M in 4.8d, superviral) and @draleksandrabrown 'longer, healthier hair' holds (IG 2.03M in 11.0d, 3%, ♥ gold) — YOUR stress-hair-loss reel is still the lane's anchor (IG 3.25M in 11.6d, 1%, ♥ gold)",
+   "name": "Retinoid & actives how-to wave — @derm.talk's tretinoin 'PURGE' guide is a top-1% breakout at 1 day (IG 416K in 1.0d (superviral, 1%, 5.3×)), @dr.zionko's 'azelaic acid is the most underrated workhorse' went superviral overnight (TT 224K in 0.9d (superviral, 3%, 6.8×)), and @skincarewithyuri's 'no-foundation' adapalene + azelaic + retinol stack is a ♥ gold follower magnet (IG 1.10M in 3.1d (superviral, 5%, 5.0×, ♥ gold))",
    "heat": 3,
-   "receipt": "(TT) @bambidoesbeauty shiny hair 817K in 0.8d (superviral, 3%, ♥ silver) · (IG) @dermatologysurgeon minoxidil-forever 1.26M in 4.8d (superviral, 1.6×) · (IG) @draleksandrabrown 2.03M in 11.0d (superviral, 3%, 65.7×, ♥ gold) · (IG) YOURS stress hair loss 3.25M in 11.6d (superviral, 1%, ♥ gold)",
+   "receipt": "(IG) @derm.talk purge 416K in 1.0d (superviral, 1%, 5.3×) · (TT) @dr.zionko azelaic 224K in 0.9d (superviral, 3%, 6.8×) · (IG) @skincarewithyuri 1.10M in 3.1d (superviral, 5%, 5.0×, ♥ gold) · (TT) @arffaderm 'how often' 46K in 1.8d (viral, 3%, 9.4×, ♥ silver)",
    "videos": [
     {
-     "author": "@bambidoesbeauty",
-     "platform": "TT",
-     "views": 816800,
-     "views_hr": 42735,
+     "author": "@derm.talk",
+     "platform": "IG",
+     "views": 415659,
+     "views_hr": 17625,
      "tier": "superviral",
-     "x_baseline": 3.1,
-     "breakout": "3%",
-     "growth": "silver",
-     "eng_top": 29,
-     "age_days": 0.8,
-     "duration_s": null,
-     "caption": "#shinyhair #colorwow #boots #drugstore #skintok",
-     "url": "https://www.tiktok.com/@bambidoesbeauty/video/7713660762417319190",
+     "x_baseline": 5.3,
+     "breakout": "1%",
+     "growth": null,
+     "eng_top": null,
+     "age_days": 1.0,
+     "duration_s": 55,
+     "caption": "Comment “PURGE”and I’ll DM you my guide to starting tretinoin, managing irritation, and the skincare products I recommend! Most importantly, purging is NOT a requirement for tretinoin to work! And you",
+     "url": "https://www.instagram.com/p/DgaJHcngokl/",
      "is_abby": false,
-     "comments": 93,
+     "comments": 225,
      "early": true,
      "sponsored": false
     },
     {
-     "author": "@dermatologysurgeon",
-     "platform": "IG",
-     "views": 1259076,
-     "views_hr": 11061,
+     "author": "@dr.zionko",
+     "platform": "TT",
+     "views": 224300,
+     "views_hr": 10466,
      "tier": "superviral",
-     "x_baseline": 1.6,
+     "x_baseline": 6.8,
+     "breakout": "3%",
+     "growth": null,
+     "eng_top": null,
+     "age_days": 0.9,
+     "duration_s": 49,
+     "caption": "Azelaic acid is one of the most underrated workhorse ingredients that helps with acne, rosacea associated redness, post-inflammatory hyperpigmentation, uneven skin tone… It’s anti-inflammatory, helps ",
+     "url": "https://www.tiktok.com/@dr.zionko/video/7714361851399703822",
+     "is_abby": false,
+     "comments": 19,
+     "early": true,
+     "sponsored": false
+    },
+    {
+     "author": "@skincarewithyuri",
+     "platform": "IG",
+     "views": 1101740,
+     "views_hr": 14749,
+     "tier": "superviral",
+     "x_baseline": 5.0,
+     "breakout": "5%",
+     "growth": "gold",
+     "eng_top": 8,
+     "age_days": 3.1,
+     "duration_s": 32,
+     "caption": "No foundation starts here🙂‍↕️✨ FYI: Please start slow if you are new to these actives. My skin is used to it so using together at same routine is no issues🙂‍↕️ #nomakeup #nofoundation #nightroutine #p",
+     "url": "https://www.instagram.com/p/DgUsW1OpCfS/",
+     "is_abby": false,
+     "comments": 466,
+     "early": false,
+     "sponsored": false
+    },
+    {
+     "author": "@arffaderm",
+     "platform": "TT",
+     "views": 46100,
+     "views_hr": 1112,
+     "tier": "viral",
+     "x_baseline": 9.4,
+     "breakout": "3%",
+     "growth": "silver",
+     "eng_top": 33,
+     "age_days": 1.8,
+     "duration_s": 12,
+     "caption": "How often to use ingredients for glow skin. #skincare #dermatologist #retinol #exfoliate #vitaminc",
+     "url": "https://www.tiktok.com/@arffaderm/video/7714057149667724557",
+     "is_abby": false,
+     "comments": 57,
+     "early": true,
+     "sponsored": false
+    }
+   ],
+   "her_coverage": {
+    "status": "green",
+    "summary": "Covered this week — your 'tretinoin if you have rosacea' (IG 78K in 2.1d (viral, 0.8×)) and 'tazarotene vs tretinoin' (IG 66K in 2.0d (viral, 0.7×)); deep corpus: tretinoin for beginners (YT 2024, 166.7K), azelaic acid for beginners (YT Feb 2026), the purge line (TT 438.6K, 2023). No take yet on stacking two retinoids",
+    "links": [
+     {
+      "label": "her tretinoin for beginners · 166.7K (YT)",
+      "url": "https://www.youtube.com/watch?v=Tq3NM18ti18"
+     },
+     {
+      "label": "her azelaic acid for beginners · 10.5K (YT)",
+      "url": "https://www.youtube.com/watch?v=mRYMysEjhWs"
+     }
+    ]
+   },
+   "corpus_position": "\"if you're using a topical retinoid there's often this purge phase where things kind of come to the surface\" (TT 438.6K, 2023) · \"I also use azelaic acid every single day for my redness and rosacea.\" · \"So many people hear the word azelaic acid and they hear acid and they think it's gonna be too irritating to combine with a retinoid\" (azelaic guide, YT 2026)",
+   "winning_length": "32–57s explainer/routine (derm.talk 55s, zionko 49s, yuri 32s) — plus a 12s 'how often' cheat sheet (♥ silver)",
+   "angles": [
+    {
+     "text": "purge vs irritation: the 3 signs that tell them apart",
+     "grounded": "yes",
+     "source": "corpus"
+    },
+    {
+     "text": "azelaic acid every day: how I pair it with a retinoid",
+     "grounded": "yes",
+     "source": "corpus"
+    },
+    {
+     "text": "adapalene AND retinol together? Pick one retinoid",
+     "grounded": "needs her take",
+     "source": "feed"
+    }
+   ],
+   "stitch_refs": [
+    2
+   ]
+  },
+  {
+   "name": "'Skin tag or skin cancer?' YES/NO quiz wave — small-creator breakouts: @leenaderm's 5-second 'NO – skin tag / YES – melanoma' cards hit 5% and 3% breakouts back to back (TT 37K in 1.5d (viral, 5%, 23.0×); 25K in 0.9d (viral, 3%, 15.4×)), while @dr.derm.love's 'Is it skin cancer?' keeps climbing (TT 387K in 3.6d (viral, 56.6×)) and her all-melanoma follow-up is breaking out (TT 95K in 1.7d (viral, 13.9×)) — your Mohs lane in a 5-second loop",
+   "heat": 2,
+   "receipt": "(TT) @leenaderm 37K in 1.5d (viral, 5%, 23.0×) · (TT) @leenaderm 25K in 0.9d (viral, 3%, 15.4×) · (TT) @dr.derm.love 387K in 3.6d (viral, 56.6×) · (TT) @dr.derm.love melanoma 95K in 1.7d (viral, 13.9×)",
+   "videos": [
+    {
+     "author": "@leenaderm",
+     "platform": "TT",
+     "views": 36800,
+     "views_hr": 1077,
+     "tier": "viral",
+     "x_baseline": 23.0,
+     "breakout": "5%",
+     "growth": null,
+     "eng_top": null,
+     "age_days": 1.5,
+     "duration_s": 5,
+     "caption": "NO – Skin tag: a soft, harmless flap of skin, common where skin rubs. YES – Melanoma: a spot that's asymmetric, irregular, multicolored or changing, and the most dangerous skin cancer. YES – Basal cel",
+     "url": "https://www.tiktok.com/@leenaderm/video/7714167524115352863",
+     "is_abby": false,
+     "comments": 1,
+     "early": true,
+     "sponsored": false
+    },
+    {
+     "author": "@leenaderm",
+     "platform": "TT",
+     "views": 24600,
+     "views_hr": 1187,
+     "tier": "viral",
+     "x_baseline": 15.4,
+     "breakout": "3%",
+     "growth": null,
+     "eng_top": null,
+     "age_days": 0.9,
+     "duration_s": 5,
+     "caption": "1. NO – Skin tags: soft, harmless growths of skin that hang from a small stalk. 2. YES – Pigmented basal cell carcinoma: BCC can be brown or blue-black and shiny, not just pink. 3. YES – Melanoma: eve",
+     "url": "https://www.tiktok.com/@leenaderm/video/7714375319943171359",
+     "is_abby": false,
+     "comments": 0,
+     "early": true,
+     "sponsored": false
+    },
+    {
+     "author": "@dr.derm.love",
+     "platform": "TT",
+     "views": 387000,
+     "views_hr": 4478,
+     "tier": "viral",
+     "x_baseline": 56.6,
      "breakout": null,
      "growth": null,
      "eng_top": null,
-     "age_days": 4.8,
-     "duration_s": 71,
-     "caption": "is minoxidil for forever? exactly how to use it to maximize results 👌🏾 🎥 mckinsey.brown #hairgrowth #minoxidil #dermatologist #thinninghair",
-     "url": "https://www.instagram.com/p/DgLTwkqOidf/",
+     "age_days": 3.6,
+     "duration_s": 5,
+     "caption": "Is it skin cancer? Bcc , idiopathic guttate hypomelanosis , melanoma (from a colleague on social media! Thanks ) #bcc #skincancer #fyp #melanoma",
+     "url": "https://www.tiktok.com/@dr.derm.love/video/7713355583264394526",
      "is_abby": false,
-     "comments": 505,
+     "comments": 22,
+     "early": false,
+     "sponsored": false
+    },
+    {
+     "author": "@dr.derm.love",
+     "platform": "TT",
+     "views": 95100,
+     "views_hr": 2342,
+     "tier": "viral",
+     "x_baseline": 13.9,
+     "breakout": null,
+     "growth": null,
+     "eng_top": null,
+     "age_days": 1.7,
+     "duration_s": 5,
+     "caption": "These are all melanoma and they aren’t my cases but from colleagues like Micheal Christopher and dr Arav #melanoma #skincancer #fyp",
+     "url": "https://www.tiktok.com/@dr.derm.love/video/7714064078834044173",
+     "is_abby": false,
+     "comments": 3,
+     "early": true,
+     "sponsored": false
+    }
+   ],
+   "her_coverage": {
+    "status": "green",
+    "summary": "Covered within 3 weeks — your 'pimple that's been growing for weeks and bleeds' BCC post (IG, late Nov) and this week's 'that dermatologist was me' tanning-history post (IG 77K in 1.1d); deep corpus: 'not a pimple, not a mole' BCC short (TT 2.7M, 2024), 10 skin warning signs incl. the ugly-duckling sign (YT 2026). Still no 5-second YES/NO quiz in the corpus; no skin-tag position on camera",
+    "links": [
+     {
+      "label": "her 'not a pimple, not a mole' BCC short · 2.7M (TT)",
+      "url": "https://www.tiktok.com/@drabby6/video/7416743719979814186"
+     },
+     {
+      "label": "her 10 skin warning signs · 1.8K (YT)",
+      "url": "https://www.youtube.com/watch?v=4SfgtGSYWQU"
+     }
+    ]
+   },
+   "corpus_position": "\"This little spot is not a pimple and it's not a mole either. This is a very subtle form of a skin cancer called basal cell carcinoma or BCC that is caused by sun exposure.\" (TT 2.7M, 2024) · \"Dermatologists use the ugly duckling sign to identify spots that are concerning for melanoma.\" (YT 2026)",
+   "winning_length": "5s YES/NO or 3-lesion quiz cards (all four receipts are 5s) — pure loop/rewatch format",
+   "angles": [
+    {
+     "text": "Mohs surgeon YES/NO: pimple, mole, or skin cancer?",
+     "grounded": "yes",
+     "source": "corpus"
+    },
+    {
+     "text": "the ugly duckling sign in five seconds",
+     "grounded": "yes",
+     "source": "corpus"
+    },
+    {
+     "text": "skin tag or melanoma? what makes me biopsy",
+     "grounded": "needs her take",
+     "source": "feed"
+    }
+   ],
+   "stitch_refs": []
+  },
+  {
+   "name": "Hair shine, breakage & hair loss — YOUR stress-hair-loss reel is still the lane's anchor (IG 3.25M in 13.6d (superviral, 1%, 33.8×, ♥ gold)), @bambidoesbeauty's drugstore shiny-hair clip keeps climbing (TT 1.60M in 2.8d (superviral, 5%, 6.1×, ♥ silver)) and @draleksandrabrown's 'longer, healthier hair' holds (IG 2.03M in 13.0d (superviral, 3%, 65.4×, ♥ gold)) — and civilians are flooding the stitch pool: 'my hair keeps falling out' (TT 4.59M), 'fine/thin hair club' (TT 1.87M), 'rough brushes snap fine hair' (TT 487K in 1.6d)",
+   "heat": 3,
+   "receipt": "(IG) YOURS stress hair loss 3.25M in 13.6d (superviral, 1%, 33.8×, ♥ gold) · (TT) @bambidoesbeauty 1.60M in 2.8d (superviral, 5%, 6.1×, ♥ silver) · (IG) @draleksandrabrown 2.03M in 13.0d (superviral, 3%, 65.4×, ♥ gold)",
+   "videos": [
+    {
+     "author": "@abby.waldmanmd",
+     "platform": "IG",
+     "views": 3254909,
+     "views_hr": 20684,
+     "tier": "superviral",
+     "x_baseline": 33.8,
+     "breakout": "1%",
+     "growth": "gold",
+     "eng_top": 1,
+     "age_days": 13.6,
+     "duration_s": 76,
+     "caption": "If you are experiencing stress induced hairloss there are some things that can help and others that won’t. Thanks to Lina 🦢 for sharing your stress related hairloss journey. What caused your telogen e",
+     "url": "https://www.instagram.com/p/Df5wY4BPADV/",
+     "is_abby": true,
+     "comments": 703,
+     "early": false,
+     "sponsored": false
+    },
+    {
+     "author": "@bambidoesbeauty",
+     "platform": "TT",
+     "views": 1600000,
+     "views_hr": 23841,
+     "tier": "superviral",
+     "x_baseline": 6.1,
+     "breakout": "5%",
+     "growth": "silver",
+     "eng_top": 28,
+     "age_days": 2.8,
+     "duration_s": null,
+     "caption": "#shinyhair #colorwow #boots #drugstore #skintok",
+     "url": "https://www.tiktok.com/@bambidoesbeauty/video/7713660762417319190",
+     "is_abby": false,
+     "comments": 172,
      "early": false,
      "sponsored": false
     },
@@ -174,11 +410,11 @@
      "views": 2026721,
      "views_hr": 14030,
      "tier": "superviral",
-     "x_baseline": 65.7,
+     "x_baseline": 65.4,
      "breakout": "3%",
      "growth": "gold",
-     "eng_top": 20,
-     "age_days": 11.0,
+     "eng_top": 21,
+     "age_days": 13.0,
      "duration_s": 79,
      "caption": "Want longer, healthier hair? You don't need expensive shampoos, growth serums, or a cabinet full of supplements. Focus on scalp health, adequate protein, and preventing breakage. Growing hair is one t",
      "url": "https://www.instagram.com/p/Df7Kp8qRre6/",
@@ -186,30 +422,11 @@
      "comments": 240,
      "early": false,
      "sponsored": false
-    },
-    {
-     "author": "@abby.waldmanmd",
-     "platform": "IG",
-     "views": 3254909,
-     "views_hr": 20684,
-     "tier": "superviral",
-     "x_baseline": 33.9,
-     "breakout": "1%",
-     "growth": "gold",
-     "eng_top": 1,
-     "age_days": 11.6,
-     "duration_s": 76,
-     "caption": "If you are experiencing stress induced hairloss there are some things that can help and others that won’t. Thanks to Lina 🦢 for sharing your stress related hairloss journey. What caused your telogen e",
-     "url": "https://www.instagram.com/p/Df5wY4BPADV/",
-     "is_abby": true,
-     "comments": 703,
-     "early": false,
-     "sponsored": false
     }
    ],
    "her_coverage": {
     "status": "green",
-    "summary": "Covered this week — stress-hair-loss reel (IG 3.25M in 11.6d, TT 433K in 11.6d) plus the 'what caused it?' follow-up (IG 75K in 2.5d). Deep corpus: minoxidil how-to (YT Mar 2026), hair-loss ratings (TT 1.9M), seb-derm shampoo mistakes (TT 119.5K, Nov 2025). Gaps: 'minoxidil forever?' and hair-shine/gloss products — no explicit position (re-checked today)",
+    "summary": "Covered this month — stress-hair-loss reel (IG 3.25M, TT 433K) and its 'what caused it?' follow-up; ketoconazole shampoo for hair loss (IG 294K in 11.0d). Deep corpus: minoxidil how-to (YT Mar 2026), hair-loss ratings (TT 1.9M). Gaps: brushing/breakage and hair-shine products — no explicit position (re-checked today)",
     "links": [
      {
       "label": "her hair-loss ratings · 1.9M (TT)",
@@ -221,324 +438,128 @@
      }
     ]
    },
-   "corpus_position": "\"Usually even after removing the stressor, there's a three-month lag. So you're not gonna even notice any growth for three months and even up to six months to get back to a normal hair cycle.\" (TE, TT 2023) · \"Minoxidil 10 out of 10. Biotin zero out of 10\" (ratings, TT) · \"the rosemary oil needs to be diluted. Put some of this with like a carrier oil.\" (TT 2024)",
-   "winning_length": "49–79s explainer/list (minoxidil 71s, longer-hair 79s, your stress hair loss 76s); the shine clip is a short product demo",
+   "corpus_position": "\"Usually even after removing the stressor, there's a three-month lag. So you're not gonna even notice any growth for three months and even up to six months to get back to a normal hair cycle.\" (TE, TT 2023) · \"Minoxidil 10 out of 10. Biotin zero out of 10\" (ratings, TT)",
+   "winning_length": "49–79s story/explainer (your stress hair loss 76s, longer-hair 79s); the shine clip is a short product demo",
    "angles": [
     {
-     "text": "why hair looks shiny: the cuticle, not a pricey gloss",
-     "grounded": "needs her take",
-     "source": "feed"
-    },
-    {
-     "angle": "stress hair loss part 2: the 3-month lag, explained",
-     "grounded": "yes",
-     "source": "corpus",
-     "verify": false
-    },
-    {
-     "angle": "'is minoxidil forever?' — what happens when you stop",
-     "grounded": "needs her take",
-     "source": "feed",
-     "verify": false
-    }
-   ],
-   "stitch_refs": []
-  },
-  {
-   "name": "'No-foundation skin' actives stacking — @skincarewithyuri's night routine (adapalene + azelaic acid + retinol, 'start slow') is a fresh superviral follower magnet (IG 936K in 1.1d, 3%, ♥ gold; TT twin 226K in 1.1d, 3%, ♥ gold), with @dermdocmalik 'peeling on tretinoin doesn't mean it's working' rising (IG 62K in 1.7d, viral)",
-   "heat": 2,
-   "receipt": "(IG) @skincarewithyuri 936K in 1.1d (superviral, 3%, ♥ gold, 403 comments) · (TT) @yurileeeee twin 226K in 1.1d (viral, 3%, ♥ gold) · (IG) @dermdocmalik retinoid peeling 62K in 1.7d (viral, 5.4×)",
-   "videos": [
-    {
-     "author": "@skincarewithyuri",
-     "platform": "IG",
-     "views": 935621,
-     "views_hr": 35045,
-     "tier": "superviral",
-     "x_baseline": 4.3,
-     "breakout": "3%",
-     "growth": "gold",
-     "eng_top": 9,
-     "age_days": 1.1,
-     "duration_s": 32,
-     "caption": "No foundation starts here🙂‍↕️✨ FYI: Please start slow if you are new to these actives. My skin is used to it so using together at same routine is no issues🙂‍↕️ #nomakeup #nofoundation #nightroutine #p",
-     "url": "https://www.instagram.com/p/DgUsW1OpCfS/",
-     "is_abby": false,
-     "comments": 403,
-     "early": true,
-     "sponsored": false
-    },
-    {
-     "author": "@yurileeeee",
-     "platform": "TT",
-     "views": 225800,
-     "views_hr": 8595,
-     "tier": "viral",
-     "x_baseline": 7.7,
-     "breakout": "3%",
-     "growth": "gold",
-     "eng_top": 14,
-     "age_days": 1.1,
-     "duration_s": 32,
-     "caption": "No foundation skin starts here🙂‍↕️✨ @@differin adapalene 0.1% @Paula's Choice azelaic acid @Murad Skincare retinol serum @Kiehl's Since 1851 avocado eye treatment @Dr.Reju-All US PDRN cream @THOME US ",
-     "url": "https://www.tiktok.com/@yurileeeee/video/7713548310996454669",
-     "is_abby": false,
-     "comments": 113,
-     "early": true,
-     "sponsored": false
-    },
-    {
-     "author": "@dermdocmalik",
-     "platform": "IG",
-     "views": 62422,
-     "views_hr": 1576,
-     "tier": "viral",
-     "x_baseline": 5.4,
-     "breakout": null,
-     "growth": null,
-     "eng_top": null,
-     "age_days": 1.7,
-     "duration_s": 64,
-     "caption": "Comment “RET” and I will send you my retinoid starter guide. Peeling on tretinoin does not mean it is working harder. It usually means you are using too much or too often. Use a pea-sized amount for y",
-     "url": "https://www.instagram.com/p/DgTRddqooGG/",
-     "is_abby": false,
-     "comments": 162,
-     "early": true,
-     "sponsored": false
-    }
-   ],
-   "her_coverage": {
-    "status": "yellow",
-    "summary": "Covered, but older — 'Tretinoin vs. retinol?' guide (YT May 2023, 23.6K; TT twin 26.6K) and how to add azelaic acid alongside a retinoid (YT, Feb 2026). No take on stacking adapalene + retinol + azelaic in one routine",
-    "links": [
-     {
-      "label": "her tretinoin vs retinol guide · 23.6K (YT)",
-      "url": "https://www.youtube.com/watch?v=Ojam23k0t4g"
-     },
-     {
-      "label": "her azelaic acid for beginners (YT 2026)",
-      "url": "https://www.youtube.com/watch?v=mRYMysEjhWs"
-     }
-    ]
-   },
-   "corpus_position": "\"So many people hear the word azelaic acid and they hear acid and they think it's gonna be too irritating to combine with a retinoid like retinol or tretinoin.\" · \"This is exactly how you're gonna add azelaic acid into your skin care routine with a retinoid.\" (azelaic acid guide)",
-   "winning_length": "32–64s routine walk-through (yuri 32s; malik 64s) — the night-routine 'shelfie' with one caution line",
-   "angles": [
-    {
-     "text": "adapalene AND retinol together? Pick one retinoid",
-     "grounded": "needs her take",
-     "source": "feed"
-    },
-    {
-     "text": "how to pair azelaic acid with your retinoid",
+     "text": "stress hair loss part 2: the 3-month lag, explained",
      "grounded": "yes",
      "source": "corpus"
     },
     {
-     "text": "peeling isn't progress: the retinoid start-slow plan",
+     "text": "breakage or shedding? check the end of the hair",
+     "grounded": "needs her take",
+     "source": "feed"
+    },
+    {
+     "text": "why hair looks shiny: the cuticle, not a pricey gloss",
      "grounded": "needs her take",
      "source": "feed"
     }
    ],
    "stitch_refs": [
-    "https://www.instagram.com/p/DgUsW1OpCfS/"
+    1
    ]
-  },
-  {
-   "name": "'Is it skin cancer?' quiz format — @dr.derm.love's new edition kept climbing (BCC vs idiopathic guttate hypomelanosis vs melanoma: TT 335K in 1.6d, viral, 49.3×; IG twin 90K in 1.7d) on top of the original at 58.5× (397K in 7.8d) — your Mohs lane in a 5-second format",
-   "heat": 2,
-   "receipt": "(TT) @dr.derm.love new edition 335K in 1.6d (viral, 49.3×) · (IG) twin 90K in 1.7d (viral) · (TT) original 397K in 7.8d (viral, 58.5×)",
-   "videos": [
-    {
-     "author": "@dr.derm.love",
-     "platform": "TT",
-     "views": 335100,
-     "views_hr": 8720,
-     "tier": "viral",
-     "x_baseline": 49.3,
-     "breakout": null,
-     "growth": null,
-     "eng_top": null,
-     "age_days": 1.6,
-     "duration_s": 5,
-     "caption": "Is it skin cancer? Bcc , idiopathic guttate hypomelanosis , melanoma (from a colleague on social media! Thanks ) #bcc #skincancer #fyp #melanoma",
-     "url": "https://www.tiktok.com/@dr.derm.love/video/7713355583264394526",
-     "is_abby": false,
-     "comments": 21,
-     "early": true,
-     "sponsored": false
-    },
-    {
-     "author": "@dr.derm.love",
-     "platform": "IG",
-     "views": 90123,
-     "views_hr": 2290,
-     "tier": "viral",
-     "x_baseline": 5.9,
-     "breakout": null,
-     "growth": null,
-     "eng_top": null,
-     "age_days": 1.7,
-     "duration_s": 6,
-     "caption": "Is it skin cancer? 1. Basal cell carcinoma- if it’s pink, stop and think 2. Tinea versicolor - tan patches , white patches- due to a yeast 3. Pigmented bcc - skin cancer but more confusing than the ty",
-     "url": "https://www.instagram.com/p/DgTTsQSybBz/",
-     "is_abby": false,
-     "comments": 6,
-     "early": true,
-     "sponsored": false
-    },
-    {
-     "author": "@dr.derm.love",
-     "platform": "TT",
-     "views": 397200,
-     "views_hr": 2463,
-     "tier": "viral",
-     "x_baseline": 58.5,
-     "breakout": null,
-     "growth": null,
-     "eng_top": null,
-     "age_days": 7.8,
-     "duration_s": 5,
-     "caption": "Is it skin cancer? Pyogenic granuloma, bcc, xanthelesma #bcc #skincancer #fyp",
-     "url": "https://www.tiktok.com/@dr.derm.love/video/7711085006751370527",
-     "is_abby": false,
-     "comments": 10,
-     "early": false,
-     "sponsored": false
-    }
-   ],
-   "her_coverage": {
-    "status": "green",
-    "summary": "Covered this week — your 'pimple that's been growing for weeks and bleeds' BCC post (IG 86K in 4.0d); deep corpus: 'not a pimple, not a mole' BCC short (TT 2.7M, 2024) and the ultimate BCC guide (YT 493K, 2024). Still no quiz / 'guess the lesion' format in the corpus",
-    "links": [
-     {
-      "label": "her 'not a pimple, not a mole' BCC short · 2.7M (TT)",
-      "url": "https://www.tiktok.com/@drabby6/video/7416743719979814186"
-     },
-     {
-      "label": "her ultimate BCC guide · 493K (YT)",
-      "url": "https://www.youtube.com/watch?v=58XvGY2s6JQ"
-     }
-    ]
-   },
-   "corpus_position": "\"This little spot is not a pimple and it's not a mole either. This is a very subtle form of a skin cancer called basal cell carcinoma or BCC that is caused by sun exposure.\" (TT 2.7M, 2024) · \"many people think of basal cell carcinomas as presenting, like a pimple that doesn't go away in 6–8 weeks, it may be bleeding, maybe growing\" (TT 2024)",
-   "winning_length": "5–6s rapid quiz (3 lesions, answer on screen) — pure loop/rewatch format",
-   "angles": [
-    {
-     "angle": "Mohs surgeon quiz: pimple, mole, or skin cancer?",
-     "grounded": "yes",
-     "source": "corpus",
-     "verify": false
-    },
-    {
-     "angle": "the 'pimple' that won't heal in 6–8 weeks",
-     "grounded": "yes",
-     "source": "corpus",
-     "verify": false
-    },
-    {
-     "angle": "bleeding bump: pyogenic granuloma vs BCC, how I tell",
-     "grounded": "needs her take",
-     "source": "feed",
-     "verify": false
-    }
-   ],
-   "stitch_refs": []
   }
  ],
  "her_wins": [
   {
-   "summary": "(IG) Wet wraps for eczema — 388K in 1.4d, SUPERVIRAL, 5% breakout, 4.0× your IG baseline, ♥ gold FOLLOWER MAGNET (top-1% engagement)",
-   "url": "https://www.instagram.com/p/DgT6G7QvQw3/",
-   "platform": "IG",
-   "age_days": 1.4,
-   "growth": "gold",
-   "eng_top": 1,
-   "open_lane": "it's pulling follows inside the winter-barrier wave — next: 'wet wraps, step by step' or 'who should NOT do wet wraps' in the same 49s hack format; post the TT version"
-  },
-  {
-   "summary": "(IG/TT) Stress-induced hair loss — IG 3.25M in 11.6d, SUPERVIRAL, 1% breakout, 33.9×, ♥ gold FOLLOWER MAGNET (top-1% engagement); TT twin 433K in 11.6d (viral, 17.2×)",
+   "summary": "(IG/TT) Stress-induced hair loss — IG 3.25M in 13.6d, SUPERVIRAL, 1% breakout, 33.8×, ♥ gold FOLLOWER MAGNET (top-1% engagement); TT twin 433K in 13.6d (viral, 17.2×)",
    "url": "https://www.instagram.com/p/Df5wY4BPADV/",
    "platform": "IG/TT",
-   "age_days": 11.6,
+   "age_days": 13.6,
    "growth": "gold",
    "eng_top": 1,
-   "open_lane": "the series is rolling ('what caused it?' follow-up: IG 75K in 2.5d) — next: 'when will it grow back?' (your 3-month-lag line) in the 76s story format"
+   "open_lane": "still pulling follows two weeks in, and civilians are posting hair-loss breakdowns at 4.6M — next: 'when will it grow back?' (your 3-month-lag line) in the same 76s story format"
   },
   {
-   "summary": "(TT/IG) 'That someone was a dermatologist' glass-skin routine — TT 820K in 6.6d, viral at 32.6× your baseline, ♥ silver FOLLOWER MAGNET (top-7% engagement); IG twin 278K in 6.6d",
+   "summary": "(TT/IG) 'That someone was a dermatologist' glass-skin routine — TT 820K in 8.6d, viral at 32.6× your baseline, ♥ silver FOLLOWER MAGNET (top-7% engagement); IG twin 278K in 8.6d",
    "url": "https://www.tiktok.com/@drabby6/video/7711520225878920478",
    "platform": "TT/IG",
-   "age_days": 6.6,
+   "age_days": 8.6,
    "growth": "silver",
    "eng_top": 7,
-   "open_lane": "the 15s 'that someone was a dermatologist' format is pulling follows — run it on a night routine (answers today's 'no-foundation' actives wave)"
+   "open_lane": "the 15s 'that someone was a dermatologist' format pulls follows (you reused it for 'that dermatologist was me', IG 77K in 1.1d) — run it on a night retinoid routine to answer today's actives wave"
+  },
+  {
+   "summary": "(IG) Wet wraps for eczema — 415K in 3.4d, viral, 4.3× your IG baseline — sitting inside the day's biggest wave (winter barrier)",
+   "url": "https://www.instagram.com/p/DgT6G7QvQw3/",
+   "platform": "IG",
+   "age_days": 3.4,
+   "open_lane": "post the TT version, then 'wet wraps, step by step' or 'who should NOT do wet wraps' in the same 49s hack format"
+  },
+  {
+   "summary": "(IG) 'Yes, you can tolerate tretinoin with rosacea' — 78K in 2.1d (viral); plus 'tazarotene vs tretinoin' 66K in 2.0d (viral) — both landing as the retinoid-purge wave breaks",
+   "url": "https://www.instagram.com/p/DgXYcRhPdZu/",
+   "platform": "IG",
+   "age_days": 2.1,
+   "open_lane": "you're already in the retinoid conversation — next: 'purge vs irritation' (your purge line is on camera) as part 3"
   }
  ],
  "more_topics": [
   {
-   "topic": "Sunglasses checklist: UV400, polarized ≠ UV protection",
+   "topic": "Blackhead extraction — 'all of that from ONE pore'",
+   "heat": 2,
+   "platform": "TT",
+   "receipt": "14.2× · @dr.mamina · 56K in 0.6d",
+   "url": "https://www.tiktok.com/@dr.mamina/video/7714479536427126046",
+   "growth": null,
+   "eng_top": null,
+   "note": "(TT) @dr.mamina 56K in 0.6d (viral, 1%, 14.2×) at <1d, after her pre-Thanksgiving extraction hit 1% / 97.3× / ♥ gold (379K in 6.8d) — extraction videos pull follows; your angle is the sebaceous-filament explainer (TT 254.6K), not squeezing on camera."
+  },
+  {
+   "topic": "Glycolic acid: 'the most versatile ingredient'",
    "heat": 2,
    "platform": "IG",
-   "receipt": "1.5× · @dr.zionko · 275K in 1.0d",
-   "url": "https://www.instagram.com/p/DgVBYAQhNNT/",
+   "receipt": "1.0× · @dermguru · 244K in 1.0d",
+   "url": "https://www.instagram.com/p/DgaEtYWx-EQ/",
    "growth": null,
    "eng_top": null,
-   "note": "(IG) @dr.zionko 275K in 1.0d, superviral, 5% breakout, 1.5× — save-this checklist; you've told people to wear sunglasses (TT 242K, 2025) but never how to pick them — needs your take on UV400."
+   "note": "(IG) @dermguru 244K in 1.0d (superviral, 1.0×) — 'how do you use glycolic acid?' community prompt; you've used glycolic for bumps (TT 1.4M stitch) — fits the actives wave."
   },
   {
-   "topic": "Derm hygiene tips ('I got you')",
-   "heat": 2,
-   "platform": "TT",
-   "receipt": "7.7× · @drsamanthaellis · 216K in 0.6d",
-   "url": "https://www.tiktok.com/@drsamanthaellis/video/7713741008969796877",
-   "growth": "gold",
-   "eng_top": 11,
-   "note": "(TT) @drsamanthaellis 216K in 0.6d, superviral, 3% breakout, 7.7×, ♥ gold — superviral at <1d — caption is hashtags only; watch first for the actual tips."
+   "topic": "'Time to update my résumé' — derm vs AI",
+   "heat": 1,
+   "platform": "IG",
+   "receipt": "10.5× · @drgeria · 74K in 1.6d",
+   "url": "https://www.instagram.com/p/DgYt7UDB_ve/",
+   "growth": null,
+   "eng_top": null,
+   "note": "(IG) @drgeria 74K in 1.6d (viral, 10.5×) — AI-replaces-derm humor; pairs with today's news (AI skin-cancer apps missed melanomas)."
   },
   {
-   "topic": "Extraction video (pre-holiday)",
-   "heat": 2,
-   "platform": "TT",
-   "receipt": "42.1× · @dr.mamina · 164K in 4.8d",
-   "url": "https://www.tiktok.com/@dr.mamina/video/7712177572964093215",
-   "growth": "gold",
-   "eng_top": 8,
-   "note": "(TT) @dr.mamina 164K in 4.8d, viral, 1% breakout, 42.1×, ♥ gold — extraction videos pull follows for small creators; not a lane you post in."
+   "topic": "Itchy finger blisters (dyshidrotic eczema)",
+   "heat": 1,
+   "platform": "IG",
+   "receipt": "3.7× · @draleksandrabrown · 115K in 2.0d",
+   "url": "https://www.instagram.com/p/DgXgYqjx_J3/",
+   "growth": null,
+   "eng_top": null,
+   "note": "(IG) @draleksandrabrown 115K in 2.0d (viral, 3.7×) — winter-hand eczema explainer; adjacent to your wet-wraps win — needs your take on hand eczema."
   },
   {
-   "topic": "How much sunscreen for your face?",
+   "topic": "Sunglasses checklist: UV400, polarized ≠ UV protection",
    "heat": 1,
    "platform": "TT",
-   "receipt": "34.4× · @arffaderm · 169K in 5.8d",
-   "url": "https://www.tiktok.com/@arffaderm/video/7711827566058867981",
+   "receipt": "5.0× · @dr.zionko · 164K in 2.8d",
+   "url": "https://www.tiktok.com/@dr.zionko/video/7713674552554966285",
    "growth": null,
    "eng_top": null,
-   "note": "(TT) @arffaderm 169K in 5.8d, viral, 3% breakout, 34.4× — small-creator breakout; you've covered SPF choice, not the amount — needs your take on the dose."
-  },
-  {
-   "topic": "Race-day skin prep (pro athlete)",
-   "heat": 2,
-   "platform": "TT",
-   "receipt": "81.1× · @dr.tomassian · 867K in 6.7d",
-   "url": "https://www.tiktok.com/@dr.tomassian/video/7711472290478837006",
-   "growth": null,
-   "eng_top": null,
-   "note": "(TT) @dr.tomassian 867K in 6.7d, viral, 1% breakout, 81.1× — event skin-prep format; brand-tagged (SkinCeuticals), discount it."
+   "note": "(TT) @dr.zionko 164K in 2.8d (viral, 5.0×) — save-this checklist (IG version broke out earlier this week); needs your take on UV400."
   }
  ],
  "stitch_shortlist": [
   {
    "author": "@dermiyo.skin",
    "platform": "TT",
-   "views": 3028400,
-   "age_days": 2.6,
-   "comments": 559,
+   "views": 6090452,
+   "age_days": 3.6,
+   "comments": 930,
    "url": "https://www.tiktok.com/@dermiyo.skin/video/7713688662596144417",
-   "seed_topic": "retinol",
+   "seed_topic": "skincare",
    "source": "feed",
    "verify": false,
-   "heat": 2,
+   "heat": 3,
    "claim": "'Every pimple type has its fix' — whitehead, blackhead, red pimple, tiny bumps, deep cyst, each with one product",
    "viral": true,
    "comment_heat": false,
@@ -553,199 +574,100 @@
    },
    "pitch": {
     "the_claim": "Every kind of pimple has its own fix — match the bump to the product and it goes away.",
-    "why_it_stitches": "3.03M in 0.6d (5047K/day) — heat 3, the fastest in-lane wave in today's scrape, from the same account behind 'every skin problem has its ingredient' (now 5.27M). Half-right: the bump types are real, but deep cysts are a prescription problem, not an over-the-counter one. Civilian explainer — punch at the oversimplification. Now 2.6d old — rising: yes. [Dec 2 refresh: now 2.6d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded on acne treatment — your 'Tretinoin vs. retinol?' guide (YT 2023, https://www.youtube.com/watch?v=Ojam23k0t4g: 'clear your acne using a very popular product, retinol and retinoids'). ✏️ the cyst = see-a-derm line — needs her take.",
+    "why_it_stitches": "6.09M in 3.6d (1.69M/day) — heat 3, doubled since the last scrape (3.03M → 6.09M) and the biggest still-rising in-lane wave in today's pool. Half-right: the bump types are real, but deep cysts are a prescription problem, not an over-the-counter one. Civilian explainer — punch at the oversimplification. 3.6d old — rising: yes.",
+    "your_fit": "Grounded on acne treatment — your 'How to use Tretinoin for beginners' guide (YT 2024, 166.7K, https://www.youtube.com/watch?v=Tq3NM18ti18) and sebaceous filaments vs blackheads (TT 254.6K, https://www.tiktok.com/@drabby6/video/7409461139559501099). ✏️ the cyst = see-a-derm line — needs her take.",
     "angles": [
      "derm grades the pimple cheat sheet: which ones need a prescription",
      "deep cysts: why no spot treatment will fix them",
-     "switch, don't quit: what to use instead of picking"
+     "blackhead or sebaceous filament? the one the list gets wrong"
     ],
     "length": "original eats ~5s; 30–45s total"
    }
   },
   {
-   "author": "@skincarewithyuri",
-   "platform": "IG",
-   "views": 935621,
-   "age_days": 3.2,
-   "comments": 403,
-   "url": "https://www.instagram.com/p/DgUsW1OpCfS/",
-   "seed_topic": null,
-   "source": "in-group",
+   "author": "@abbeyyung",
+   "platform": "TT",
+   "views": 487057,
+   "age_days": 1.6,
+   "comments": 777,
+   "url": "https://www.tiktok.com/@abbeyyung/video/7714433708433870110",
+   "seed_topic": "haircare",
+   "source": "feed",
    "verify": false,
    "heat": 1,
-   "claim": "'No foundation starts here' — adapalene + azelaic acid + retinol + more in one night routine ('my skin is used to it')",
+   "claim": "Fine hair breaks easily — a too-rough brush can snap it (stitching @glowbygure)",
    "viral": true,
    "comment_heat": true,
    "rubric": {
     "specific_claim": true,
     "her_lane": true,
     "trigger": "half-right",
-    "rising": true,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 6
-   },
-   "pitch": {
-    "the_claim": "Stack adapalene, retinol and azelaic acid in the same night routine and you won't need foundation.",
-    "why_it_stitches": "In-group ♥ follower magnet: IG 936K in 1.1d (superviral, 3% breakout, ♥ gold, 403 comments) + TT twin 226K in 1.1d (3%, ♥ gold). Half-right: the actives are good, but two retinoids in one routine is a classic over-exfoliation setup — she even says 'start slow'. Civilian creator — 'yes, and —'. Now 3.2d old — rising: yes. [Dec 2 refresh: now 3.2d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded — your azelaic-with-a-retinoid explainer ('so many people hear the word azelaic acid… they think it's gonna be too irritating to combine with a retinoid') and retinoid guide (https://www.youtube.com/watch?v=Ojam23k0t4g). ✏️ the 'two retinoids at once' verdict — needs her take.",
-    "angles": [
-     "yes, and — keep the azelaic, pick ONE retinoid",
-     "you want me to WHAT? adapalene plus retinol",
-     "the no-foundation routine a derm would actually build"
-    ],
-    "length": "original eats ~5s; 30–45s total"
-   }
-  },
-  {
-   "author": "@_jcurly_",
-   "platform": "TT",
-   "views": 247050,
-   "age_days": 2.6,
-   "comments": 299,
-   "url": "https://www.tiktok.com/@_jcurly_/video/7713695938635697422",
-   "seed_topic": "retinol",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "claim": "'Someone said I looked 39 — I need retinol right now' (she's 30)",
-   "viral": true,
-   "comment_heat": true,
-   "rubric": {
-    "specific_claim": true,
-    "her_lane": true,
-    "trigger": "surprising",
     "rising": true,
     "big_enough": false,
     "punches_ok": true,
     "score": 5
    },
    "pitch": {
-    "the_claim": "If someone guesses you look older, retinol is the emergency fix.",
-    "why_it_stitches": "247K in 0.6d (412K/day) — pacing past 200K/day at <1d, 299 comments (a relatable sting). Surprising/half-right: retinol helps, but it's a months-long play — and daily sunscreen does more for 'looking 39' than any retinol. Civilian creator — empathy-first, never punch down. Size is the miss (247K so far; recorded honestly). Now 2.6d old — rising: yes. [Dec 2 refresh: now 2.6d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded — your retinoid guide (YT 2023, https://www.youtube.com/watch?v=Ojam23k0t4g) and azelaic-with-a-retinoid explainer. ✏️ 'how long until retinol shows results' — needs her take on the timeline.",
+    "the_claim": "If your hair is fine, the wrong brush is what's making it thin.",
+    "why_it_stitches": "487K in 1.6d (304K/day) — pacing past 200K/day with 777 comments (disproportionate — the fine-hair crowd is talking). Half-right: rough brushing does cause breakage, but if the part is widening, that's shedding or pattern hair loss, not your brush. Civilian creator — empathy-first. Size is the miss (heat 1 so far; recorded honestly). 1.6d old — rising: yes.",
+    "your_fit": "Grounded on hair loss — your stress-hair-loss reel (IG 3.25M, ♥ gold, https://www.instagram.com/p/Df5wY4BPADV/), 'Minoxidil 10 out of 10. Biotin zero out of 10' (TT 1.9M, https://www.tiktok.com/@drabby6/video/7584977569896844574), telogen effluvium explainer ('more hairs in the sink and the shower on your hairbrush', https://www.tiktok.com/@drabby6/video/7283982955536665902). ✏️ the brush itself — needs her take.",
     "angles": [
-     "empathy-first: you look 30 — here's what retinol actually does",
-     "retinol is a 3-month plan, not an emergency",
-     "the cheaper anti-aging step that beats retinol: sunscreen"
-    ],
-    "length": "original eats ~5s; 25–40s total"
-   }
-  }
- ],
- "more_stitches": [
-  {
-   "author": "@lucy_seitz",
-   "platform": "TT",
-   "views": 7614780,
-   "age_days": 6.5,
-   "comments": 633,
-   "url": "https://www.tiktok.com/@lucy_seitz/video/7712257101355126029",
-   "seed_topic": "hairtok",
-   "source": "feed",
-   "verify": false,
-   "heat": 3,
-   "viral": true,
-   "claim": "'Perming layered hair is a struggle of its own' — cosmetology-school perm ASMR",
-   "rubric": {
-    "specific_claim": false,
-    "her_lane": false,
-    "trigger": null,
-    "rising": false,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 2
-   },
-   "pitch": {
-    "the_claim": "'Perming layered hair is a struggle of its own' — cosmetology-school perm ASMR",
-    "why_it_stitches": "7.61M in 4.5d (1692K/day) — size-guaranteed. Borderline lane: chemical-process hair content, no claim to correct. [Dec 2 refresh: now 6.5d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "needs her take — no perm position in the corpus.",
-    "angles": [
-     "what a perm does to your hair (and scalp)"
-    ],
-    "length": "thin pitch — original eats ~5s; 20–40s total"
-   }
-  },
-  {
-   "author": "@simisear__",
-   "platform": "TT",
-   "views": 6814538,
-   "age_days": 5.7,
-   "comments": 1,
-   "url": "https://www.tiktok.com/@simisear__/video/7712568703274978582",
-   "seed_topic": "hairtok",
-   "source": "feed",
-   "verify": false,
-   "heat": 3,
-   "viral": true,
-   "claim": "'pink to make the girls wink' — pink hair-colour clip",
-   "rubric": {
-    "specific_claim": false,
-    "her_lane": false,
-    "trigger": null,
-    "rising": false,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 2
-   },
-   "pitch": {
-    "the_claim": "'pink to make the girls wink' — pink hair-colour clip",
-    "why_it_stitches": "6.81M in 3.7d (1842K/day) — size-guaranteed. Borderline lane: a hair-colour clip with no claim — the only derm hook is what bleach/dye does to the hair shaft and scalp. [Dec 2 refresh: now 5.7d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "needs her take — no bleach/dye position in the corpus.",
-    "angles": [
-     "what bleach + bright dye do to your hair"
-    ],
-    "length": "thin pitch — original eats ~5s; 20–40s total"
-   }
-  },
-  {
-   "author": "@dermiyo.skin",
-   "platform": "TT",
-   "views": 5271664,
-   "age_days": 4.6,
-   "comments": 1011,
-   "url": "https://www.tiktok.com/@dermiyo.skin/video/7712966975982406951",
-   "seed_topic": "skincare",
-   "source": "feed",
-   "verify": false,
-   "heat": 3,
-   "claim": "'Every skin problem has its ingredient' — blackheads = salicylic acid, red pimples = benzoyl peroxide, dark spots = …",
-   "viral": true,
-   "comment_heat": false,
-   "rubric": {
-    "specific_claim": true,
-    "her_lane": true,
-    "trigger": "half-right",
-    "rising": false,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 5
-   },
-   "pitch": {
-    "the_claim": "Every skin problem has one ingredient that fixes it — just match the problem to the acid.",
-    "why_it_stitches": "5.27M in 2.6d (2028K/day) — heat 3, still climbing (3.80M on 11/29 → 5.27M). Half-right: the pairings are mostly textbook, but 'one problem, one ingredient' skips strength, irritation and when you actually need a prescription. Civilian explainer account — punch at the oversimplification, not the creator. Now 4.6d old — rising: no. [Dec 2 refresh: now 4.6d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded — your '5 ingredients that fade pores and blackheads' guide (YT 2023, https://www.youtube.com/watch?v=4QmVqoOF2cY: sebaceous filaments vs blackheads) and azelaic acid for beginners (YT Feb 2026, https://www.youtube.com/watch?v=mRYMysEjhWs: 'I also use azelaic acid every single day for my redness and rosacea'). ✏️ where the map breaks (strength, combos) — needs her take.",
-    "angles": [
-     "derm grades the ingredient cheat sheet: right, wrong, missing",
-     "sebaceous filaments aren't blackheads — salicylic won't 'fix' them",
-     "the one ingredient I'd add for dark spots: azelaic acid"
+     "breakage or hair loss? check the root end",
+     "empathy-first: fine hair isn't failing you — here's the test",
+     "switch, don't quit: gentler brushing, keep the minoxidil"
     ],
     "length": "original eats ~5s; 30–45s total"
    }
   },
   {
-   "author": "@howitworkssss",
+   "author": "@derm.talk",
+   "platform": "IG",
+   "views": 415659,
+   "age_days": 1.0,
+   "comments": 225,
+   "url": "https://www.instagram.com/p/DgaJHcngokl/",
+   "seed_topic": null,
+   "source": "in-group",
+   "verify": false,
+   "heat": 1,
+   "claim": "'Comment PURGE' — a derm's guide to starting tretinoin and managing the purge/irritation",
+   "viral": false,
+   "comment_heat": true,
+   "rubric": {
+    "specific_claim": true,
+    "her_lane": true,
+    "trigger": "half-right",
+    "rising": true,
+    "big_enough": false,
+    "punches_ok": true,
+    "score": 5
+   },
+   "pitch": {
+    "the_claim": "Starting tretinoin means a purge — push through it and the breakouts are a sign it's working.",
+    "why_it_stitches": "In-group breakout: @derm.talk IG 416K in 1.0d (superviral, 1%, 5.3×) — top-1% of that creator's own history, at 1.0d. Half-right: a retinoid purge is real but short and in your usual breakout zones; new spots in new places or weeks of burning is irritation, not progress. Fellow derm — 'yes, and —', never a dunk. Size is the miss (416K so far; recorded honestly). Rising: yes.",
+    "your_fit": "Grounded — 'if you're using a topical retinoid there's often this purge phase where things kind of come to the surface' (TT 438.6K, https://www.tiktok.com/@drabby6/video/7223052065885392170); full start-slow plan in your tretinoin beginners guide (YT 166.7K, https://www.youtube.com/watch?v=Tq3NM18ti18); this week's 'tretinoin with rosacea' post (IG 78K in 0.8d). ✏️ how many weeks still counts as a purge — needs her take.",
+    "angles": [
+     "yes, and — purge vs irritation: the 3 signs",
+     "empathy-first: week 3 of tretinoin and it looks worse",
+     "switch, don't quit: the buffer trick for tretinoin burn"
+    ],
+    "length": "original eats ~5–8s; 35–55s total (the winning actives explainers run 32–57s)"
+   }
+  }
+ ],
+ "more_stitches": [
+  {
+   "author": "@dermiyo.skin",
    "platform": "TT",
-   "views": 4213021,
-   "age_days": 6.7,
-   "comments": 827,
-   "url": "https://www.tiktok.com/@howitworkssss/video/7712161410645544214",
-   "seed_topic": "hair growth",
+   "views": 6168955,
+   "age_days": 5.6,
+   "comments": 1135,
+   "url": "https://www.tiktok.com/@dermiyo.skin/video/7712966975982406951",
+   "seed_topic": "skincare",
    "source": "feed",
    "verify": false,
-   "heat": 2,
-   "claim": "'How a lack of minerals can affect your hair — and the signs are visible' — a nutrition-deficiency hair explainer",
+   "heat": 3,
+   "claim": "'Every skin problem has its ingredient' — blackheads = salicylic, red pimples = benzoyl peroxide, dark spots = azelaic…",
    "viral": true,
    "comment_heat": false,
    "rubric": {
@@ -758,30 +680,29 @@
     "score": 5
    },
    "pitch": {
-    "the_claim": "Low minerals show up in your hair — so a supplement will fix your hair loss.",
-    "why_it_stitches": "4.21M in 3.7d (1139K/day) — a specific, half-right hair claim at heat-2 size: deficiencies (iron, zinc) CAN cause shedding, but most hair loss isn't a deficiency and supplementing blind doesn't help. A civilian explainer account — punch at the claim, not the creator. Now 6.7d old — rising: no. (Carried from an earlier scrape — views as of that extract.) [Dec 2 refresh: now 6.7d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded — your hair-loss ratings: \"Minoxidil 10 out of 10. Biotin zero out of 10\" (TT 1.9M, https://www.tiktok.com/@drabby6/video/7584977569896844574); playbook: biotin doesn't help unless you're actually deficient and can mess up how your labs look. Telogen effluvium explainer (TT 32.8K, https://www.tiktok.com/@drabby6/video/7283982955536665902). ✏️ which labs you'd actually order — needs her take.",
+    "the_claim": "'Every skin problem has its ingredient' — blackheads = salicylic, red pimples = benzoyl peroxide, dark spots = azelaic…",
+    "why_it_stitches": "6.17M in 5.6d (1.10M/day) — heat 3, still the largest in-lane explainer (5.27M → 6.17M). Half-right: pairings are textbook, but 'one problem, one ingredient' skips strength, irritation and prescriptions. 5.6d old — rising: no.",
+    "your_fit": "Grounded — azelaic acid for beginners (YT Feb 2026, https://www.youtube.com/watch?v=mRYMysEjhWs: 'I also use azelaic acid every single day for my redness and rosacea').",
     "angles": [
-     "half-right: when a deficiency really IS the cause",
-     "biotin 0/10 — and why it can mess up your labs",
-     "the labs a dermatologist checks before any supplement"
+     "where the ingredient map breaks: when you need a prescription"
     ],
-    "length": "original eats ~5–8s; 45–75s total — 76s hair explainers are your current ♥ magnets"
+    "length": "thin pitch — original eats ~5s; 20–40s total"
    }
   },
   {
-   "author": "@erinsviralfinds",
+   "author": "@siarlaaa",
    "platform": "TT",
-   "views": 2937881,
-   "age_days": 3.3,
-   "comments": 119,
-   "url": "https://www.tiktok.com/@erinsviralfinds/video/7713435191640853774",
+   "views": 5096126,
+   "age_days": 2.1,
+   "comments": 1834,
+   "url": "https://www.tiktok.com/@siarlaaa/video/7714259174493932820",
    "seed_topic": "skincare",
    "source": "feed",
    "verify": false,
-   "heat": 2,
+   "heat": 3,
+   "claim": "'I'm trying my best, bismillah' — a Daviena Skincare brand-owner clip (no claim in caption)",
    "viral": true,
-   "claim": "'Exposing her secret…' — an acne-treatment product reveal (#acnetreatment #sensitiveskin)",
+   "comment_heat": false,
    "rubric": {
     "specific_claim": false,
     "her_lane": true,
@@ -792,11 +713,44 @@
     "score": 4
    },
    "pitch": {
-    "the_claim": "'Exposing her secret…' — an acne-treatment product reveal (#acnetreatment #sensitiveskin)",
-    "why_it_stitches": "2.94M in 1.3d (2260K/day) — size-guaranteed. In-lane acne plug; the actual product/claim is only in the video — watch first. [Dec 2 refresh: now 3.3d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded on acne — your retinoid guide (https://www.youtube.com/watch?v=Ojam23k0t4g).",
+    "the_claim": "'I'm trying my best, bismillah' — a Daviena Skincare brand-owner clip (no claim in caption)",
+    "why_it_stitches": "5.10M in 2.1d (2.43M/day) — heat 3, size-guaranteed. Borderline lane: a skincare-brand plug inside lifestyle content (likely Indonesian audience); no claim visible — watch first to see whether a product promise is made. 2.1d old — rising: yes.",
+    "your_fit": "needs her take — brand-specific.",
     "angles": [
-     "derm reacts: does this viral acne 'secret' work?"
+     "derm reacts: what to check before buying a viral brand"
+    ],
+    "length": "thin pitch — original eats ~5s; 20–40s total"
+   }
+  },
+  {
+   "author": "@sophiacarter516",
+   "platform": "TT",
+   "views": 4593942,
+   "age_days": 6.3,
+   "comments": 121,
+   "url": "https://www.tiktok.com/@sophiacarter516/video/7712683498418523423",
+   "seed_topic": "hair loss",
+   "source": "feed",
+   "verify": false,
+   "heat": 2,
+   "claim": "'My hair keeps falling out and I have no idea what to do' — a hair-loss breakdown story",
+   "viral": true,
+   "comment_heat": false,
+   "rubric": {
+    "specific_claim": true,
+    "her_lane": true,
+    "trigger": "dangerous",
+    "rising": false,
+    "big_enough": true,
+    "punches_ok": true,
+    "score": 5
+   },
+   "pitch": {
+    "the_claim": "'My hair keeps falling out and I have no idea what to do' — a hair-loss breakdown story",
+    "why_it_stitches": "4.59M in 6.3d (729K/day) — heat 2. In-lane and emotional; only 121 comments on 4.59M suggests a product-ad setup — check the ending for a pitch. 6.3d old — rising: no.",
+    "your_fit": "Grounded — your stress-hair-loss reel (IG 3.25M, ♥ gold, https://www.instagram.com/p/Df5wY4BPADV/) and the 3-month-lag line (TE explainer, https://www.tiktok.com/@drabby6/video/7283982955536665902).",
+    "angles": [
+     "empathy-first: what to do the week your hair starts shedding"
     ],
     "length": "thin pitch — original eats ~5s; 20–40s total"
    }
@@ -804,28 +758,29 @@
   {
    "author": "@brunalohaiine",
    "platform": "TT",
-   "views": 2089619,
-   "age_days": 3.8,
-   "comments": 559,
+   "views": 2480659,
+   "age_days": 4.8,
+   "comments": 630,
    "url": "https://www.tiktok.com/@brunalohaiine/video/7713245202395172114",
    "seed_topic": "skincare",
    "source": "feed",
    "verify": false,
    "heat": 2,
-   "viral": true,
    "claim": "'Husband: just splash some water' — her shower: hydration, exfoliation, shaving, skincare",
+   "viral": true,
+   "comment_heat": false,
    "rubric": {
     "specific_claim": false,
     "her_lane": false,
     "trigger": null,
-    "rising": true,
+    "rising": false,
     "big_enough": true,
     "punches_ok": true,
-    "score": 3
+    "score": 2
    },
    "pitch": {
     "the_claim": "'Husband: just splash some water' — her shower: hydration, exfoliation, shaving, skincare",
-    "why_it_stitches": "2.09M in 1.8d (1161K/day) — size-guaranteed. Borderline lane: body-care routine comedy (Portuguese caption); hook is over-exfoliating in the shower. [Dec 2 refresh: now 3.8d old; views as of the 11/30 scrape — no new scrape landed since.]",
+    "why_it_stitches": "2.48M in 4.8d (517K/day) — heat 2, size-guaranteed. Borderline lane: body-care routine comedy (Portuguese caption); the derm hook is over-exfoliating in a winter shower. 4.8d old — rising: no.",
     "your_fit": "Grounded — your itchy-winter-skin tips (YT 2024, https://www.youtube.com/watch?v=cJQHnQhfffw).",
     "angles": [
      "the derm shower routine: what to cut in winter"
@@ -834,18 +789,52 @@
    }
   },
   {
+   "author": "@y3zzika",
+   "platform": "TT",
+   "views": 2469646,
+   "age_days": 4.7,
+   "comments": 1791,
+   "url": "https://www.tiktok.com/@y3zzika/video/7713289649225010462",
+   "seed_topic": "hairtok",
+   "source": "feed",
+   "verify": false,
+   "heat": 2,
+   "claim": "'Every time my mom sees me dye my hair' — purple hair-dye clip (no claim)",
+   "viral": true,
+   "comment_heat": false,
+   "rubric": {
+    "specific_claim": false,
+    "her_lane": false,
+    "trigger": null,
+    "rising": false,
+    "big_enough": true,
+    "punches_ok": true,
+    "score": 2
+   },
+   "pitch": {
+    "the_claim": "'Every time my mom sees me dye my hair' — purple hair-dye clip (no claim)",
+    "why_it_stitches": "2.47M in 4.7d (525K/day) — heat 2, size-guaranteed. Borderline lane: hair-colour humor; the only derm hook is what bleach/dye does to the hair shaft and scalp. 4.7d old — rising: no.",
+    "your_fit": "needs her take — no bleach/dye position in the corpus.",
+    "angles": [
+     "what bleach + bright dye do to your hair"
+    ],
+    "length": "thin pitch — original eats ~5s; 20–40s total"
+   }
+  },
+  {
    "author": "@kkgdc3",
    "platform": "TT",
-   "views": 2039780,
-   "age_days": 4.0,
-   "comments": 1459,
+   "views": 2384529,
+   "age_days": 5.0,
+   "comments": 1612,
    "url": "https://www.tiktok.com/@kkgdc3/video/7713186899036261663",
    "seed_topic": "hairtok",
    "source": "feed",
    "verify": false,
    "heat": 2,
-   "viral": true,
    "claim": "(hair-colour transformation, no claim)",
+   "viral": true,
+   "comment_heat": false,
    "rubric": {
     "specific_claim": false,
     "her_lane": false,
@@ -857,42 +846,10 @@
    },
    "pitch": {
     "the_claim": "(hair-colour transformation, no claim)",
-    "why_it_stitches": "2.04M in 2.0d (1020K/day) — size-guaranteed. Borderline lane: a hair-colour clip with no claim — the only derm hook is what bleach/dye does to the hair shaft and scalp. [Dec 2 refresh: now 4.0d old; views as of the 11/30 scrape — no new scrape landed since.]",
+    "why_it_stitches": "2.38M in 5.0d (477K/day) — heat 2, size-guaranteed. Borderline lane: hair-colour clip, no claim. 5.0d old — rising: no.",
     "your_fit": "needs her take — no bleach/dye position in the corpus.",
     "angles": [
      "what bleach + bright dye do to your hair"
-    ],
-    "length": "thin pitch — original eats ~5s; 20–40s total"
-   }
-  },
-  {
-   "author": "@skinwithjen",
-   "platform": "TT",
-   "views": 1833474,
-   "age_days": 4.0,
-   "comments": 132,
-   "url": "https://www.tiktok.com/@skinwithjen/video/7713199996006305045",
-   "seed_topic": "skincare",
-   "source": "feed",
-   "verify": false,
-   "heat": 2,
-   "viral": true,
-   "claim": "'YesStyle Black Friday sale — up to 50% off, use my codes' (affiliate haul)",
-   "rubric": {
-    "specific_claim": true,
-    "her_lane": false,
-    "trigger": null,
-    "rising": false,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 3
-   },
-   "pitch": {
-    "the_claim": "'YesStyle Black Friday sale — up to 50% off, use my codes' (affiliate haul)",
-    "why_it_stitches": "1.83M in 1.0d (1833K/day) — size-guaranteed. Borderline/affiliate — discount it; pace qualifies (≥200K/day) and Cyber Monday is tomorrow. (Carried from an earlier scrape — views as of that extract.) [Dec 2 refresh: now 4.0d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "needs her take on K-beauty picks; ties to today's budget theme.",
-    "angles": [
-     "derm's Cyber Monday cart: what's worth it"
     ],
     "length": "thin pitch — original eats ~5s; 20–40s total"
    }
@@ -900,16 +857,17 @@
   {
    "author": "@llhg098",
    "platform": "TT",
-   "views": 1806712,
-   "age_days": 5.9,
-   "comments": 744,
+   "views": 2146875,
+   "age_days": 6.9,
+   "comments": 851,
    "url": "https://www.tiktok.com/@llhg098/video/7712465477993385230",
    "seed_topic": "hairtok",
    "source": "feed",
    "verify": false,
    "heat": 2,
-   "viral": true,
    "claim": "(hair-colour transformation, no claim)",
+   "viral": true,
+   "comment_heat": false,
    "rubric": {
     "specific_claim": false,
     "her_lane": false,
@@ -921,7 +879,7 @@
    },
    "pitch": {
     "the_claim": "(hair-colour transformation, no claim)",
-    "why_it_stitches": "1.81M in 3.9d (463K/day) — size-guaranteed. Borderline lane: a hair-colour clip with no claim — the only derm hook is what bleach/dye does to the hair shaft and scalp. [Dec 2 refresh: now 5.9d old; views as of the 11/30 scrape — no new scrape landed since.]",
+    "why_it_stitches": "2.15M in 6.9d (311K/day) — heat 2, size-guaranteed. Borderline lane: hair-colour clip, no claim. 6.9d old — rising: no.",
     "your_fit": "needs her take — no bleach/dye position in the corpus.",
     "angles": [
      "what bleach + bright dye do to your hair"
@@ -930,11 +888,95 @@
    }
   },
   {
+   "author": "@finehairfinesse",
+   "platform": "TT",
+   "views": 1866160,
+   "age_days": 2.9,
+   "comments": 2016,
+   "url": "https://www.tiktok.com/@finehairfinesse/video/7713969931246701832",
+   "seed_topic": "hair loss",
+   "source": "feed",
+   "verify": false,
+   "heat": 2,
+   "claim": "'Wanna join the fine / thin hair club? Everyone's welcome' — a thin-hair support/community clip",
+   "viral": true,
+   "comment_heat": true,
+   "rubric": {
+    "specific_claim": false,
+    "her_lane": true,
+    "trigger": null,
+    "rising": true,
+    "big_enough": true,
+    "punches_ok": true,
+    "score": 4
+   },
+   "pitch": {
+    "the_claim": "'Wanna join the fine / thin hair club? Everyone's welcome' — a thin-hair support/community clip",
+    "why_it_stitches": "1.87M in 2.9d (644K/day) — heat 2, 2016 comments (community heat). No specific claim — the stitch is empathy + a plan, never a correction. 2.9d old — rising: yes.",
+    "your_fit": "Grounded — 'Minoxidil 10 out of 10' (TT 1.9M, https://www.tiktok.com/@drabby6/video/7584977569896844574); minoxidil how-to (YT 2026, https://www.youtube.com/watch?v=yJ4_IUmdBlM).",
+    "angles": [
+     "empathy-first: welcome to the club — here's what actually regrows hair"
+    ],
+    "length": "thin pitch — original eats ~5s; 20–40s total"
+   }
+  },
+  {
+   "author": "@tjqevh2015",
+   "platform": "TT",
+   "views": 1638540,
+   "age_days": 3.0,
+   "comments": 585,
+   "url": "https://www.tiktok.com/@tjqevh2015/video/7713882378611035422",
+   "seed_topic": "hair loss",
+   "source": "feed",
+   "verify": false,
+   "heat": 2,
+   "claim": "'The hardest battle is with yourself' — a men's hair transformation (#BattleWolf hair-care brand tags)",
+   "viral": true,
+   "comment_heat": false,
+   "rubric": {
+    "specific_claim": false,
+    "her_lane": true,
+    "trigger": null,
+    "rising": true,
+    "big_enough": true,
+    "punches_ok": true,
+    "score": 4
+   },
+   "pitch": {
+    "the_claim": "'The hardest battle is with yourself' — a men's hair transformation (#BattleWolf hair-care brand tags)",
+    "why_it_stitches": "1.64M in 3.0d (546K/day) — heat 2. Borderline lane: likely a hair-system/brand transformation, not a treatment — doubt stated; watch first. 3.0d old — rising: yes.",
+    "your_fit": "Grounded on male pattern hair loss — your hair-loss ratings (TT 1.9M, https://www.tiktok.com/@drabby6/video/7584977569896844574).",
+    "angles": [
+     "hair system vs treatment: what a derm would try first"
+    ],
+    "length": "thin pitch — original eats ~5s; 20–40s total"
+   }
+  },
+  {
+   "author": "@dermangelo",
+   "platform": "TT",
+   "views": 1443959,
+   "age_days": 3.4,
+   "comments": 221,
+   "url": "https://www.tiktok.com/@dermangelo/video/7713782422747237663",
+   "seed_topic": "dermatologist",
+   "source": "feed",
+   "verify": false,
+   "heat": 2,
+   "claim": "content unidentifiable from feed (caption 'NOT THE BARBER!' + #dermreacts only) — watch in-app first",
+   "viral": true,
+   "comment_heat": false,
+   "rubric": null,
+   "pitch": null,
+   "unidentified": true
+  },
+  {
    "author": "@theprettyhack",
    "platform": "TT",
-   "views": 1213335,
-   "age_days": 5.7,
-   "comments": 153,
+   "views": 1402595,
+   "age_days": 6.7,
+   "comments": 159,
    "url": "https://www.tiktok.com/@theprettyhack/video/7712540783194246414",
    "seed_topic": "dermatologist",
    "source": "feed",
@@ -953,79 +995,29 @@
     "score": 5
    },
    "pitch": {
-    "the_claim": "Sunscreen on your face for decades = visibly younger skin; the neck you skipped shows the difference.",
-    "why_it_stitches": "1.21M in 2.7d (449K/day) — heat 2, a surprising (and true) photo claim squarely in your skin-cancer / sun-protection lane. A civilian 'pretty hack' account sharing a real case — the angle is 'yes, and —': the neck, chest and ears are where you'll find the skin cancers too. Now 5.7d old — rising: no. (Carried from an earlier scrape — views as of that extract.) [Dec 2 refresh: now 5.7d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded on why derms take sun protection seriously — 'we see the damage that it can do' (sunscreen guide, YT 2023, https://www.youtube.com/watch?v=4roQeEahZoI); anti-aging guide (YT 2024): extrinsic aging like 'the paint of a car' chipping and fading. ✏️ the Mohs view — which spots you remove on the neck — needs her take.",
+    "the_claim": "'She protected her face from the sun for 40 years, but not her neck — she was 92' (the published face-vs-neck photo)",
+    "why_it_stitches": "1.40M in 6.7d (209K/day) — heat 2, a true and surprising photo claim in your sun-protection lane; 'yes, and —' the neck, chest and ears are where the skin cancers show up too. 6.7d old — rising: no.",
+    "your_fit": "Grounded — 'Dermatologists use the ugly duckling sign' (10 skin warning signs, YT 2026, https://www.youtube.com/watch?v=4SfgtGSYWQU); BCC short (TT 2.7M, https://www.tiktok.com/@drabby6/video/7416743719979814186). ✏️ the Mohs view of the neck — needs her take.",
     "angles": [
-     "yes, and — where I find skin cancers people never sunscreen",
-     "the 3 spots everyone skips: neck, ears, back of hands",
-     "Mohs surgeon reacts: what that neck tells me"
-    ],
-    "length": "original eats ~5s; 30–45s total"
-   }
-  },
-  {
-   "author": "@gelovonni",
-   "platform": "TT",
-   "views": 995371,
-   "age_days": 3.4,
-   "comments": 506,
-   "url": "https://www.tiktok.com/@gelovonni/video/7713399629156551967",
-   "seed_topic": "hairtok",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "viral": true,
-   "unidentified": true,
-   "claim": "content unidentifiable from feed (no caption) — watch in-app first",
-   "rubric": null,
-   "pitch": null
-  },
-  {
-   "author": "@spencer.barbosa",
-   "platform": "TT",
-   "views": 988559,
-   "age_days": 6.6,
-   "comments": 237,
-   "url": "https://www.tiktok.com/@spencer.barbosa/video/7712223316563545364",
-   "seed_topic": "skincare",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "viral": true,
-   "claim": "'This is past glass skin, it's a mirror' — the glass-skin trend",
-   "rubric": {
-    "specific_claim": true,
-    "her_lane": true,
-    "trigger": "half-right",
-    "rising": false,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 5
-   },
-   "pitch": {
-    "the_claim": "'This is past glass skin, it's a mirror' — the glass-skin trend",
-    "why_it_stitches": "989K in 3.6d (275K/day) — size-guaranteed. In-lane trend (≥200K/day); ties to your glass-skin ♥ win. (Carried from an earlier scrape — views as of that extract.) [Dec 2 refresh: now 6.6d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded on the format — your glass-skin routine ♥ win (https://www.tiktok.com/@drabby6/video/7711520225878920478).",
-    "angles": [
-     "'glass skin' vs healthy skin — what a derm wants to see"
+     "yes, and — the 3 spots everyone skips with sunscreen"
     ],
     "length": "thin pitch — original eats ~5s; 20–40s total"
    }
   },
   {
-   "author": "@samaraispinkk",
+   "author": "@akmerimaerinmarie",
    "platform": "TT",
-   "views": 913813,
-   "age_days": 6.2,
-   "comments": 102,
-   "url": "https://www.tiktok.com/@samaraispinkk/video/7712352387092073741",
-   "seed_topic": "glassskin",
+   "views": 1249073,
+   "age_days": 4.4,
+   "comments": 236,
+   "url": "https://www.tiktok.com/@akmerimaerinmarie/video/7713387426688814367",
+   "seed_topic": "skincare",
    "source": "feed",
    "verify": false,
-   "heat": 1,
+   "heat": 2,
+   "claim": "'Consistency with Korean skincare saved my skin' — affiliate K-beauty routine",
    "viral": true,
-   "claim": "'My glass skin routine' — IUNIK paid partnership",
+   "comment_heat": false,
    "rubric": {
     "specific_claim": true,
     "her_lane": true,
@@ -1036,11 +1028,11 @@
     "score": 5
    },
    "pitch": {
-    "the_claim": "'My glass skin routine' — IUNIK paid partnership",
-    "why_it_stitches": "914K in 3.2d (286K/day) — size-guaranteed. Sponsored — discounted; pace qualifies (≥200K/day). (Carried from an earlier scrape — views as of that extract.) [Dec 2 refresh: now 6.2d old; views as of the 11/30 scrape — no new scrape landed since.]",
+    "the_claim": "'Consistency with Korean skincare saved my skin' — affiliate K-beauty routine",
+    "why_it_stitches": "1.25M in 4.4d (284K/day) — heat 2. Sponsored/affiliate — discounted; size-guaranteed. 4.4d old — rising: no.",
     "your_fit": "Grounded on the format — your glass-skin routine ♥ win (https://www.tiktok.com/@drabby6/video/7711520225878920478).",
     "angles": [
-     "what a 'milk essence' actually does"
+     "what 'saved my skin' really was: consistency, not the brand"
     ],
     "length": "thin pitch — original eats ~5s; 20–40s total"
    }
@@ -1048,16 +1040,17 @@
   {
    "author": "@dermiyo.skin",
    "platform": "TT",
-   "views": 802723,
-   "age_days": 4.1,
-   "comments": 244,
+   "views": 1206884,
+   "age_days": 5.1,
+   "comments": 344,
    "url": "https://www.tiktok.com/@dermiyo.skin/video/7713158355790859553",
    "seed_topic": "skincare",
    "source": "feed",
    "verify": false,
-   "heat": 1,
-   "viral": true,
+   "heat": 2,
    "claim": "'The right order for your skincare: cleanser, serum, moisturizer, sunscreen'",
+   "viral": true,
+   "comment_heat": false,
    "rubric": {
     "specific_claim": true,
     "her_lane": true,
@@ -1069,166 +1062,21 @@
    },
    "pitch": {
     "the_claim": "'The right order for your skincare: cleanser, serum, moisturizer, sunscreen'",
-    "why_it_stitches": "803K in 1.1d (730K/day) — size-guaranteed. Same creator as today's top stitch; mostly correct — 'yes, and —' (where retinoids and spot treatments go). (Carried from an earlier scrape — views as of that extract.) [Dec 2 refresh: now 4.1d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded on routines — your glass-skin routine ♥ win (https://www.tiktok.com/@drabby6/video/7711520225878920478).",
+    "why_it_stitches": "1.21M in 5.1d (237K/day) — heat 2. Same creator as today's top stitch; mostly correct — 'yes, and —' (where retinoids and spot treatments go). 5.1d old — rising: no.",
+    "your_fit": "Grounded — azelaic-with-a-retinoid order (YT 2026, https://www.youtube.com/watch?v=mRYMysEjhWs).",
     "angles": [
-     "yes, and — where your retinoid goes in that order"
-    ],
-    "length": "thin pitch — original eats ~5s; 20–40s total"
-   }
-  },
-  {
-   "author": "@akmerimaerinmarie",
-   "platform": "TT",
-   "views": 600777,
-   "age_days": 3.4,
-   "comments": 142,
-   "url": "https://www.tiktok.com/@akmerimaerinmarie/video/7713387426688814367",
-   "seed_topic": "skincare",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "viral": true,
-   "claim": "'Consistency with Korean skincare has saved my skin' (#affiliate)",
-   "rubric": {
-    "specific_claim": false,
-    "her_lane": true,
-    "trigger": null,
-    "rising": true,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 4
-   },
-   "pitch": {
-    "the_claim": "'Consistency with Korean skincare has saved my skin' (#affiliate)",
-    "why_it_stitches": "601K in 1.4d (429K/day) — size-guaranteed. Sponsored/affiliate — discounted; pace qualifies (≥200K/day). [Dec 2 refresh: now 3.4d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded on the format — your glass-skin routine ♥ win (https://www.tiktok.com/@drabby6/video/7711520225878920478).",
-    "angles": [
-     "glass skin: consistency beats the product"
-    ],
-    "length": "thin pitch — original eats ~5s; 20–40s total"
-   }
-  },
-  {
-   "author": "@curlybethany",
-   "platform": "TT",
-   "views": 493511,
-   "age_days": 3.7,
-   "comments": 72,
-   "url": "https://www.tiktok.com/@curlybethany/video/7713295076247538966",
-   "seed_topic": "hairtok",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "viral": true,
-   "unidentified": true,
-   "claim": "content unidentifiable from feed (no caption) — watch in-app first",
-   "rubric": null,
-   "pitch": null
-  },
-  {
-   "author": "@styledbysammyyy",
-   "platform": "TT",
-   "views": 318797,
-   "age_days": 2.8,
-   "comments": 58,
-   "url": "https://www.tiktok.com/@styledbysammyyy/video/7713621959027739917",
-   "seed_topic": "hairtok",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "viral": true,
-   "claim": "'Her roots wouldn't hold a curl or take products' — a stylist's damaged-hair rescue",
-   "rubric": {
-    "specific_claim": false,
-    "her_lane": true,
-    "trigger": null,
-    "rising": true,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 4
-   },
-   "pitch": {
-    "the_claim": "'Her roots wouldn't hold a curl or take products' — a stylist's damaged-hair rescue",
-    "why_it_stitches": "319K in 0.8d (398K/day) — size-guaranteed. In-lane-adjacent hair-damage story (≥200K/day at <1d); watch for what caused it. [Dec 2 refresh: now 2.8d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "needs her take — depends on the cause.",
-    "angles": [
-     "why your roots won't hold a curl: a derm's take"
-    ],
-    "length": "thin pitch — original eats ~5s; 20–40s total"
-   }
-  },
-  {
-   "author": "@hannah.lee155",
-   "platform": "TT",
-   "views": 303767,
-   "age_days": 3.5,
-   "comments": 172,
-   "url": "https://www.tiktok.com/@hannah.lee155/video/7713371386202311966",
-   "seed_topic": "hairtok",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "viral": true,
-   "claim": "'The prettiest hairstyle I've ever done' — long tutorial",
-   "rubric": {
-    "specific_claim": false,
-    "her_lane": false,
-    "trigger": null,
-    "rising": true,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 3
-   },
-   "pitch": {
-    "the_claim": "'The prettiest hairstyle I've ever done' — long tutorial",
-    "why_it_stitches": "304K in 1.5d (203K/day) — size-guaranteed. Borderline lane: hairstyling tutorial, no claim. [Dec 2 refresh: now 3.5d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "needs her take.",
-    "angles": [
-     "tight styles and traction hair loss: the warning signs"
-    ],
-    "length": "thin pitch — original eats ~5s; 20–40s total"
-   }
-  },
-  {
-   "author": "@glowwithobehi",
-   "platform": "TT",
-   "views": 135691,
-   "age_days": 2.2,
-   "comments": 79,
-   "url": "https://www.tiktok.com/@glowwithobehi/video/7713834969126194465",
-   "seed_topic": "retinol",
-   "source": "feed",
-   "verify": false,
-   "heat": 1,
-   "viral": true,
-   "claim": "'Retinal skincare with a completely different texture' — bubble retinal product plug",
-   "rubric": {
-    "specific_claim": true,
-    "her_lane": true,
-    "trigger": "half-right",
-    "rising": true,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 6
-   },
-   "pitch": {
-    "the_claim": "'Retinal skincare with a completely different texture' — bubble retinal product plug",
-    "why_it_stitches": "136K in 0.2d (271K/day) — size-guaranteed. Product plug; pace qualifies at <1d. Retinal ties to today's actives theme. [Dec 2 refresh: now 2.2d old; views as of the 11/30 scrape — no new scrape landed since.]",
-    "your_fit": "Grounded — your retinoid guide (https://www.youtube.com/watch?v=Ojam23k0t4g).",
-    "angles": [
-     "retinal vs retinol vs tretinoin in 30 seconds"
+     "yes, and — where your retinoid goes in the order"
     ],
     "length": "thin pitch — original eats ~5s; 20–40s total"
    }
   }
  ],
  "menu_lines": [
-  "(IG) 'Cicaplast Balm B5 — its best uses' — the winter-barrier wave, 1.91M in 2.0d (61.8× · 1%) [watch](https://www.instagram.com/p/DgSiyZJR6-g/)",
-  "(TT) shiny hair on a drugstore budget (Color Wow) — 817K in 0.8d (superviral · 3% · ♥) [watch](https://www.tiktok.com/@bambidoesbeauty/video/7713660762417319190)",
-  "(IG) 'No-foundation skin' — adapalene + azelaic + retinol stacking, 936K in 1.1d (3% · ♥) [watch](https://www.instagram.com/p/DgUsW1OpCfS/)",
-  "(TT) 'Is it skin cancer?' new edition — BCC vs guttate hypomelanosis vs melanoma, 335K in 1.6d (49.3×) [watch](https://www.tiktok.com/@dr.derm.love/video/7713355583264394526)",
-  "(IG) Sunglasses checklist — UV400, polarized ≠ UV protection, 275K in 1.0d (superviral · 5%) [watch](https://www.instagram.com/p/DgVBYAQhNNT/)"
+  "(IG) 'Cicaplast Balm B5 — its best uses' — the winter-barrier wave, 2.16M in 4.0d (69.9× · 1%; TT twin 121.5×) [watch](https://www.instagram.com/p/DgSiyZJR6-g/)",
+  "(TT) 'Skin tag or skin cancer?' YES/NO quiz — small-creator breakout, 37K in 1.5d (23.0× · 5%) [watch](https://www.tiktok.com/@leenaderm/video/7714167524115352863)",
+  "(TT) Blackhead extraction — 'all of that from ONE pore', 56K in 0.6d (14.2× · 1%) [watch](https://www.tiktok.com/@dr.mamina/video/7714479536427126046)",
+  "(IG) Tretinoin 'purge' — what's normal when you start, 416K in 1.0d (superviral · 1%) [watch](https://www.instagram.com/p/DgaJHcngokl/)",
+  "(TT) Shiny hair on a drugstore budget (Color Wow) — 1.60M in 2.8d (superviral · 5% · ♥) [watch](https://www.tiktok.com/@bambidoesbeauty/video/7713660762417319190)"
  ],
  "news": [
   {
@@ -1238,7 +1086,7 @@
    "source": "Euronews (Annals of Internal Medicine study)",
    "url": "https://www.euronews.com/2026/12/01/ai-powered-apps-often-fail-to-detect-skin-cancer-study-finds",
    "published": "Dec 1, 2026",
-   "age_days": 1,
+   "age_days": 2,
    "verify": true
   },
   {
@@ -1248,7 +1096,7 @@
    "source": "Reuters (via WTVB)",
    "url": "https://wtvbam.com/2026/11/30/sol-gels-skin-cancer-prevention-gel-meets-main-goal-in-late-stage-study",
    "published": "Nov 30, 2026",
-   "age_days": 2,
+   "age_days": 3,
    "verify": true
   },
   {
@@ -1258,7 +1106,7 @@
    "source": "Irish News / Press Association",
    "url": "https://irishnews.com/news/uk/reprogramming-immune-system-could-target-deadly-skin-cancer-5Y6KLMNCIJPVBLMZGHYRLUTUEI",
    "published": "Nov 27, 2026",
-   "age_days": 5,
+   "age_days": 6,
    "verify": true
   }
  ]
