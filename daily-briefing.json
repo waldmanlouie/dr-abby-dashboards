@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "date": "2026-12-05",
- "generated_at": "2026-12-05T06:27:28-05:00",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T06:22:33-05:00",
  "generated_by": "briefing-build v3.0.0 (Dashboards/briefing-build.md)",
- "signals_generated_at": "2026-12-05T11:22:02Z",
- "stitch_generated_at": "2026-12-05T11:22:16Z",
+ "signals_generated_at": "2026-12-06T11:21:43Z",
+ "stitch_generated_at": "2026-12-06T11:21:53Z",
  "source_extract": "2026-12-04T10:15:17Z",
- "meta_notes": "FEEDS: both builders re-ran OK, but today's ~6:20 Dropbox refresh had NOT landed when this ran — Competitor Analysis.xlsx and Stitch Candidates.xlsx are both stamped Dec 4 11:20. Trending extract = 12/4 10:15Z, which is newer than the 12/2 data yesterday's briefing carried, so themes, receipts, wins and menu were fully re-read. Your stress-hair-loss reel (IG 3.25M) aged out of the feed, so it is no longer in her_wins. NEWS: 3 searches; no new derm story <48h with a verifiable dateline. A medicalxpress melanoma/immunotherapy piece (Dec 2026) could not be opened to check its dateline, so it was left out. The AI-apps (Dec 1) and Sol-Gel (Nov 30) items carried over and were re-aged. Stitch lane calls: makeup, hairstyling and non-English rows excluded (lisarguedas, heyinlees, yourm3thplug, kriziaraso).",
+ "meta_notes": "FEEDS: both builders re-ran OK, but NO NEW DATA — the Dropbox refresh still hasn't landed since Dec 4 (Competitor Analysis.xlsx and Stitch Candidates.xlsx both stamped Dec 4 11:20; trending extract still 12/4 10:15Z, the same inputs as yesterday). So themes, receipts, her_wins, menu lines and corpus positions carry over from yesterday's full read; corpus searches were not re-run because the themes didn't change. Stitch items re-aged from today's feed; heat and the rising check recomputed (@hennaranix 4.6d → rising: no). Dropped from the stitches because they aged out of the stitch feed: @akmerimaerinmarie. NEWS: 2 searches; no new derm story <48h with a verifiable dateline. The AI-apps (Dec 1) and Sol-Gel (Nov 30) items carried over and were re-aged. TIME: started 6:21 AM; cut to a re-age build because the inputs were unchanged. The virality sweep, news date checks and validation were done in full. STITCH LANE CALLS unchanged from yesterday.",
  "themes": [
   {
    "name": "Winter barrier & moisturizer wave — @draleksandrabrown's 'Cicaplast Balm B5 — best uses' is still the day's top signal ((IG) IG 2.28M in 6.0d (superviral, 3%, 73.6×); (TT) twin TT 401K in 5.6d (viral, 5%, 136.5×) — a 136× monster), with @dermguru's 'I hate lotion too — 4 hacks' ((TT) TT 327K in 6.0d (viral, 10.2×)) and YOUR wet-wraps eczema hack riding it ((IG) IG 429K in 5.4d (viral, 4.5×))",
@@ -553,7 +553,7 @@
    "author": "@lorenzodereinarz",
    "platform": "TT",
    "views": 369071,
-   "age_days": 1.9,
+   "age_days": 2.9,
    "comments": 75,
    "url": "https://www.tiktok.com/@lorenzodereinarz/video/7715064567692283167",
    "seed_topic": "skincare",
@@ -574,7 +574,7 @@
    },
    "pitch": {
     "the_claim": "Dull skin? Flood it — four hydrating layers, one after another, and the glow shows up.",
-    "why_it_stitches": "369K in 1.9d (194K/day) — the freshest big in-lane wave in the pool, and it's an EPISODE (series format = follower-magnet profile). Half-right: humectant layering on damp skin works, but four layers with no occlusive on top can evaporate and leave skin tighter. Creator teaching, not a derm — punches sideways. 1.9d old — rising: yes. 6/6.",
+    "why_it_stitches": "369K in 2.9d (127K/day) — the freshest big in-lane wave in the pool, and it's an EPISODE (series format = follower-magnet profile). Half-right: humectant layering on damp skin works, but four layers with no occlusive on top can evaporate and leave skin tighter. Creator teaching, not a derm — punches sideways. 2.9d old — rising: yes. 6/6.",
     "your_fit": "Grounded on the seal step — petroleum jelly 'provides an occlusive dressing, basically an occlusive moisturizer that prevents the water from escaping your skin' (winter skin, YT 2023, https://www.youtube.com/watch?v=Ne51lzjHK_o); 'use an occlusive moisturizer … which actually kind of seals over' (repair your skin barrier, YT 2023, https://www.youtube.com/watch?v=LOIq9trNKbw). ✏️ No on-camera position on 'skin flooding' by name — needs her take on whether four layers beats two.",
     "angles": [
      "yes, and — the step skin flooding forgets: seal it",
@@ -588,7 +588,7 @@
    "author": "@motherknowswest",
    "platform": "TT",
    "views": 401590,
-   "age_days": 4.6,
+   "age_days": 5.6,
    "comments": 935,
    "url": "https://www.tiktok.com/@motherknowswest/video/7714077719771745549",
    "seed_topic": "tretinoin",
@@ -609,7 +609,7 @@
    },
    "pitch": {
     "the_claim": "Tretinoin plus azelaic acid after 30 should change my skin — fast.",
-    "why_it_stitches": "402K in 4.6d (87.3K/day); in-lane and sitting right on today's retinoid & azelaic wave. Half-right: the pairing is excellent, but expectations are the trap — retinoid results take months and the first weeks can look worse. Civilian starting out — empathy-first, never a dunk. Rising is the miss (4.6d; recorded honestly) — 5/6.",
+    "why_it_stitches": "402K in 5.6d (72K/day); in-lane and sitting right on today's retinoid & azelaic wave. Half-right: the pairing is excellent, but expectations are the trap — retinoid results take months and the first weeks can look worse. Civilian starting out — empathy-first, never a dunk. Rising is the miss (4.6d; recorded honestly) — 5/6.",
     "your_fit": "Grounded — 'So many people hear the word azelaic acid and they hear acid and they think it's gonna be too irritating to combine with a retinoid' (azelaic guide, YT 2026, https://www.youtube.com/watch?v=mRYMysEjhWs); the purge line (TT 438.6K, https://www.tiktok.com/@drabby6/video/7223052065885392170); start-slow plan in your tretinoin beginners guide (YT 166.7K, https://www.youtube.com/watch?v=Tq3NM18ti18).",
     "angles": [
      "empathy-first: what week 1, week 6 and month 3 look like",
@@ -658,7 +658,7 @@
    "author": "@ericanic0le",
    "platform": "TT",
    "views": 70090,
-   "age_days": 4.6,
+   "age_days": 5.6,
    "comments": 45,
    "url": "https://www.tiktok.com/@ericanic0le/video/7714081034815425806",
    "seed_topic": "tretinoin",
@@ -679,7 +679,7 @@
    },
    "pitch": {
     "the_claim": "Peeling from tretinoin? Zinc cream heals everything.",
-    "why_it_stitches": "70.1K in 4.6d (15.2K/day) — a specific product claim on top of the retinoid wave. Half-right: a thick barrier cream can calm retinoid peel, but 'heals everything' oversells it and the real fix is usually frequency. Size and rising are misses (4.6d, 70K) — 4/6, kept for claim quality.",
+    "why_it_stitches": "70.1K in 5.6d (13K/day) — a specific product claim on top of the retinoid wave. Half-right: a thick barrier cream can calm retinoid peel, but 'heals everything' oversells it and the real fix is usually frequency. Size and rising are misses (4.6d, 70K) — 4/6, kept for claim quality.",
     "your_fit": "Grounded on the fix — tretinoin beginners guide: 'give your skin a little bit of breather for a few nights … rebuild your skin barrier' (YT 166.7K, https://www.youtube.com/watch?v=Tq3NM18ti18). ✏️ No zinc-cream position on camera — needs her take.",
     "angles": [
      "switch, don't quit: retinoid peel — the buffer trick",
@@ -693,7 +693,7 @@
    "author": "@hennaranix",
    "platform": "TT",
    "views": 68484,
-   "age_days": 3.6,
+   "age_days": 4.6,
    "comments": 70,
    "url": "https://www.tiktok.com/@hennaranix/video/7714457187745025302",
    "seed_topic": "kbeauty",
@@ -707,14 +707,14 @@
     "specific_claim": true,
     "her_lane": true,
     "trigger": "dangerous",
-    "rising": true,
+    "rising": false,
     "big_enough": false,
     "punches_ok": true,
-    "score": 5
+    "score": 4
    },
    "pitch": {
     "the_claim": "An antibacterial wipe is a quick way to clean your face.",
-    "why_it_stitches": "68.5K in 3.6d (19.0K/day) — dangerous-trigger claim (disinfectant wipes on facial skin = irritation) behind a 'don't try this at home' wink the comments may not take. Still rising (3.6d). Size is the miss — 5/6 on a clean trigger. Civilian — empathy-first.",
+    "why_it_stitches": "68.5K in 4.6d (15K/day) — dangerous-trigger claim (disinfectant wipes on facial skin = irritation) behind a 'don't try this at home' wink the comments may not take. Still rising (3.6d). Size is the miss — 5/6 on a clean trigger. Civilian — empathy-first.",
     "your_fit": "✏️ No on-camera position on antibacterial/disinfectant wipes — needs her take. Adjacent: her face-washing guide (YT 2023, https://www.youtube.com/watch?v=PKsy4KW90Xw).",
     "angles": [
      "you want me to wipe my face with WHAT?",
@@ -763,7 +763,7 @@
    "author": "@dermangelo",
    "platform": "TT",
    "views": 1762457,
-   "age_days": 5.4,
+   "age_days": 6.4,
    "comments": 258,
    "url": "https://www.tiktok.com/@dermangelo/video/7713782422747237663",
    "seed_topic": "dermatologist",
@@ -776,39 +776,6 @@
    "rubric": null,
    "pitch": null,
    "unidentified": true
-  },
-  {
-   "author": "@akmerimaerinmarie",
-   "platform": "TT",
-   "views": 1426336,
-   "age_days": 6.4,
-   "comments": 264,
-   "url": "https://www.tiktok.com/@akmerimaerinmarie/video/7713387426688814367",
-   "seed_topic": "skincare",
-   "source": "feed",
-   "verify": false,
-   "heat": 2,
-   "claim": "'Consistency with Korean skincare saved my skin' — SPONSORED glass-skin routine",
-   "viral": true,
-   "comment_heat": false,
-   "rubric": {
-    "specific_claim": true,
-    "her_lane": true,
-    "trigger": "half-right",
-    "rising": false,
-    "big_enough": true,
-    "punches_ok": true,
-    "score": 5
-   },
-   "pitch": {
-    "the_claim": "Korean skincare, done consistently, saved my skin.",
-    "why_it_stitches": "1.43M in 6.4d (223K/day) — size-guaranteed; SPONSORED (discounted, never menu). Half-right: consistency is the real hero, not the K-label. Not rising (6.4d).",
-    "your_fit": "Adjacent — your glass-skin routine ((TT) 820K, ♥ silver, https://www.tiktok.com/@drabby6/video/7711520225878920478) is the answer video. ✏️ No K-beauty position on camera — needs her take.",
-    "angles": [
-     "yes, and — consistency, not the country, saved her skin"
-    ],
-    "length": "thin pitch — original eats ~5s; 25–40s total"
-   }
   },
   {
    "author": "@skincarewithyuri",
@@ -847,7 +814,7 @@
    "author": "@skincancerdoctor",
    "platform": "TT",
    "views": 669826,
-   "age_days": 3.1,
+   "age_days": 4.1,
    "comments": 0,
    "url": "https://www.tiktok.com/@skincancerdoctor/video/7714640651681287444",
    "seed_topic": "skin cancer",
@@ -877,7 +844,7 @@
    "source": "Euronews (Annals of Internal Medicine study)",
    "url": "https://www.euronews.com/2026/12/01/ai-powered-apps-often-fail-to-detect-skin-cancer-study-finds",
    "published": "Dec 1, 2026",
-   "age_days": 4,
+   "age_days": 5,
    "verify": true
   },
   {
@@ -887,7 +854,7 @@
    "source": "Reuters (via WTVB)",
    "url": "https://wtvbam.com/2026/11/30/sol-gels-skin-cancer-prevention-gel-meets-main-goal-in-late-stage-study",
    "published": "Nov 30, 2026",
-   "age_days": 5,
+   "age_days": 6,
    "verify": true
   }
  ]
