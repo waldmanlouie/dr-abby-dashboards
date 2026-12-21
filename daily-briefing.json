@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "date": "2026-12-20",
- "generated_at": "2026-12-20T06:27:20-05:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T06:22:46-05:00",
  "generated_by": "briefing-build v3.0.0 (Dashboards/briefing-build.md)",
- "signals_generated_at": "2026-12-20T11:22:45Z",
- "stitch_generated_at": "2026-12-20T11:22:55Z",
+ "signals_generated_at": "2026-12-21T11:21:43Z",
+ "stitch_generated_at": "2026-12-21T11:21:52Z",
  "source_extract": "2026-12-20T10:15:11Z",
- "meta_notes": "FEEDS: fresh data, extracted Dec 20 (the first update since Dec 18). Some older videos weren't re-checked, so their counts are marked with the date they come from. TRANSCRIPTS: the searchable library ends Apr 12, 2026; newer videos of yours were checked by caption only. STITCHES: claims are read from captions, so watch each original first. Some stitches came from the raw stitch sheet because the feed left them out. NEWS: 8 searches; nothing under 48 hours old qualified. Skipped STAT's Dec 18 look at the 'sunscreen causes cancer' claim (the claim is from this summer) and Lindsey Vonn's skin cancer news (you already reacted). LEFT OUT (no skin or hair-health claim): hairstyling, haircut, hair color, wig and makeup clips, even at high views.",
+ "meta_notes": "NO NEW DATA OVERNIGHT: both feeds were rebuilt this morning, but the trending extract is still Dec 20 (same videos, same counts) and the stitch sheet wasn't re-scraped. So today's themes, menu, wins and stitches carry forward from Dec 20, and every count and age is as of the Dec 20 scrape. Most videos are about a day older than they say. NEWS: 3 fresh searches found nothing new dated in the last 48 hours. The 3 items are re-aged from yesterday's checked datelines (now 6–7 days old, the last day for the hand eczema item). Earlier notes, still true: Some older videos weren't re-checked, so their counts are marked with the date they come from. TRANSCRIPTS: the searchable library ends Apr 12, 2026; newer videos of yours were checked by caption only. STITCHES: claims are read from captions, so watch each original first. Some stitches came from the raw stitch sheet because the feed left them out. NEWS: 8 searches; nothing under 48 hours old qualified. Skipped STAT's Dec 18 look at the 'sunscreen causes cancer' claim (the claim is from this summer) and Lindsey Vonn's skin cancer news (you already reacted). LEFT OUT (no skin or hair-health claim): hairstyling, haircut, hair color, wig and makeup clips, even at high views.",
  "menu_lines": [
   "(IG) 'Barnacle' age spots: what they are (superviral, 371K in 0.9d · 22.5×) [watch](https://www.instagram.com/p/DhIrtuuRlzK/)",
   "(IG) A simple routine that works (superviral, 2.48M in 1.9d · 11.8×) [watch](https://www.instagram.com/p/DhGLwHqRQ9i/)",
@@ -1999,7 +1999,7 @@
    "source": "Healio",
    "url": "https://www.healio.com/news/hematology-oncology/20261215/galleri-wins-landmark-fda-approval-as-first-multicancer-blood-test-for-adults-over-50",
    "published": "Dec 15, 2026",
-   "age_days": 5,
+   "age_days": 6,
    "verify": true
   },
   {
@@ -2009,7 +2009,7 @@
    "source": "Dermatology Times",
    "url": "https://www.dermatologytimes.com/view/abs-201-shows-promising-hair-regrowth-in-phase-1-2a-pattern-hair-loss-trial",
    "published": "Dec 15, 2026",
-   "age_days": 5,
+   "age_days": 6,
    "verify": true
   },
   {
@@ -2019,7 +2019,7 @@
    "source": "Dermatology Times",
    "url": "https://www.dermatologytimes.com/view/fda-approves-delgocitinib-anzupgo-cream-teens-chronic-hand-eczema",
    "published": "Dec 14, 2026",
-   "age_days": 6,
+   "age_days": 7,
    "verify": true
   }
  ]
