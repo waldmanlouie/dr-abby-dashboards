@@ -1,12 +1,12 @@
 {
  "schema": 1,
- "date": "2026-12-22",
- "generated_at": "2026-12-22T06:28:45-05:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T06:24:05-05:00",
  "generated_by": "briefing-build v3.0.0 (Dashboards/briefing-build.md)",
- "signals_generated_at": "2026-12-22T11:21:41Z",
- "stitch_generated_at": "2026-12-22T11:21:51Z",
+ "signals_generated_at": "2026-12-23T11:21:47Z",
+ "stitch_generated_at": "2026-12-23T11:21:57Z",
  "source_extract": "2026-12-21T10:15:27Z",
- "meta_notes": "FEEDS: fresh data, extracted Dec 21, for both trending videos and stitches. Some older videos weren't re-checked, so their counts are marked with the date they come from. TRANSCRIPTS: the searchable library ends Apr 12, 2026; newer videos of yours were checked by caption only. STITCHES: claims are read from captions, so watch each original first. Some stitches came from the raw stitch sheet because the feed left them out. One stitch (the kids' skincare clip) is only hours old, so its pace is shaky. NEWS: 4 searches. The Galleri item is 7 days old, its last day. Dropped yesterday's Anzupgo item (8 days old). LEFT OUT (no skin or hair-health claim): an internist's in-flight earache hack (3.4M), an oncologist's breast cancer story (seeded under melanoma), haircut grow-outs, makeup, eyebrow, toothpaste and homelessness clips, even at high views.",
+ "meta_notes": "FEEDS: no new data today. The newest extract is still Dec 21 for both trending videos and stitches, so themes, menu, wins and topics carry over from yesterday unchanged, and every view count is as of Dec 21. The stitch feed now counts ages from today while the views stayed frozen, so stitch paces read low; items that met the size guarantee on the first count stay listed and say so. Three shortlist and two overflow stitches crossed the 4-day rising window, so their scores dropped by one; the spray-tan stitch fell to heat 2. TRANSCRIPTS: the searchable library ends Apr 12, 2026; newer videos of yours were checked by caption only. STITCHES: claims are read from captions, so watch each original first. NEWS: 5 searches. Nothing new in the last 48 hours passed the date check. Dropped Galleri (8 days old). Left out the FDA rejection of imsidolimab (GPP): the Dec 21 article recaps a Dec 11 announcement. LEFT OUT (no skin or hair-health claim): an internist's in-flight earache hack (3.4M), an oncologist's breast cancer story (seeded under melanoma), haircut grow-outs, makeup, eyebrow, toothpaste and homelessness clips, even at high views.",
  "menu_lines": [
   "(IG) Redheads need more numbing medicine (YOURS — superviral, 2.00M in 1.6d · 20.8× · ♥) [watch](https://www.instagram.com/p/DhJlz8fPyWi/)",
   "(TT) 9 skin treatments in one week in Korea (superviral, 390K in 0.7d · 13.2× · ♥) [watch](https://www.tiktok.com/@yurileeeee/video/7721516736645778701)",
@@ -18,7 +18,7 @@
   {
    "name": "Hair: shedding, breakage and the wash routine",
    "heat": 3,
-   "receipt": "@dermatologist_adel's 'number 1 will transform your hair' (IG) 737K in 1.9d (superviral, 1%, 5.9×, ♥ gold) and @aamnaadel's TT twin (TT) 530K in 2.8d (viral, 1%, 11.3×) · YOURS: your stress-shedding react (IG) 916K in 6.0d (viral, 9.5×, ♥ silver) · @dermarkologist's 5 minoxidil facts (TT) 168K in 5.9d (viral, 12.0×) · in the stitch feed, a telogen effluvium regrowth diary has (TT) 7.01M in 3.0d and 'you're breaking it every day' has (TT) 1.35M in 2.7d",
+   "receipt": "@dermatologist_adel's 'number 1 will transform your hair' (IG) 737K in 1.9d (superviral, 1%, 5.9×, ♥ gold) and @aamnaadel's TT twin (TT) 530K in 2.8d (viral, 1%, 11.3×) · YOURS: your stress-shedding react (IG) 916K in 6.0d (viral, 9.5×, ♥ silver) · @dermarkologist's 5 minoxidil facts (TT) 168K in 5.9d (viral, 12.0×) · in the stitch feed, a telogen effluvium regrowth diary has (TT) 7.01M in 4.0d and 'you're breaking it every day' has (TT) 1.35M in 3.7d",
    "videos": [
     {
      "author": "@dermatologist_adel",
@@ -142,7 +142,7 @@
   {
    "name": "Barrier repair: zinc, slugging, barrier creams",
    "heat": 3,
-   "receipt": "@drjennyliu on slugging if you're acne-prone (TT) 220K in 2.0d (viral, 1%, 38.4×, ♥ gold) · @dr.heatherderm on the right use for barrier creams (IG) 117K in 0.6d (viral, 1%, 9.9×) · @derm.talk on zinc cream slugging (IG) 326K in 2.0d (viral, 5%, 4.3×) · @dermatologysurgeon's barrier cream picks (IG) 1.10M in 3.7d (superviral, 1.4×) · in the stitch feed, Desitin on the face has (TT) 1.20M in 3.4d",
+   "receipt": "@drjennyliu on slugging if you're acne-prone (TT) 220K in 2.0d (viral, 1%, 38.4×, ♥ gold) · @dr.heatherderm on the right use for barrier creams (IG) 117K in 0.6d (viral, 1%, 9.9×) · @derm.talk on zinc cream slugging (IG) 326K in 2.0d (viral, 5%, 4.3×) · @dermatologysurgeon's barrier cream picks (IG) 1.10M in 3.7d (superviral, 1.4×) · in the stitch feed, Desitin on the face has (TT) 1.20M in 4.4d",
    "videos": [
     {
      "author": "@drjennyliu",
@@ -382,7 +382,7 @@
   {
    "name": "Spots and skin cancer: what's worth a check",
    "heat": 2,
-   "receipt": "@dr.derm.love on a 'barnacle' age spot (IG) 403K in 1.9d (viral, 1%, 24.2×) · @dermatologist_adel's worrying nail on a plane (IG) 1.08M in 4.8d (viral, 3%, 8.7×) · @dr.derm.love's 'is it skin cancer?' quiz (TT) 483K in 5.9d as of Dec 16 (viral, 71.1×) · YOURS: your Efudex react (IG) 344K in 2.0d (viral, 3.6×, ♥ silver) · in the stitch feed, 'how a mole becomes melanoma' has (TT) 1.10M in 4.0d and a derm's 'to biopsy or not' has (TT) 1.31M in 4.6d · news peg: Nick Ferrari's makeup team spotted his skin cancer (today)",
+   "receipt": "@dr.derm.love on a 'barnacle' age spot (IG) 403K in 1.9d (viral, 1%, 24.2×) · @dermatologist_adel's worrying nail on a plane (IG) 1.08M in 4.8d (viral, 3%, 8.7×) · @dr.derm.love's 'is it skin cancer?' quiz (TT) 483K in 5.9d as of Dec 16 (viral, 71.1×) · YOURS: your Efudex react (IG) 344K in 2.0d (viral, 3.6×, ♥ silver) · in the stitch feed, 'how a mole becomes melanoma' has (TT) 1.10M in 5.0d and a derm's 'to biopsy or not' has (TT) 1.31M in 5.6d · news peg: Nick Ferrari's makeup team spotted his skin cancer (today)",
    "videos": [
     {
      "author": "@dr.derm.love",
@@ -617,7 +617,7 @@
    "author": "@jdjd8266",
    "platform": "TT",
    "views": 7014370,
-   "age_days": 3.0,
+   "age_days": 4.0,
    "comments": 104,
    "url": "https://www.tiktok.com/@jdjd8266/video/7720983383479700749",
    "seed_topic": "hair growth",
@@ -631,14 +631,14 @@
     "specific_claim": true,
     "her_lane": true,
     "trigger": "surprising",
-    "rising": true,
+    "rising": false,
     "big_enough": true,
     "punches_ok": true,
-    "score": 6
+    "score": 5
    },
    "pitch": {
     "the_claim": "Telogen effluvium shedding is scary, and here's my hair growing back.",
-    "why_it_stitches": "(TT) 7.01M in 3.0d (2.34M/day), 104 comments. The biggest hair video this week by far. A patient showing real regrowth, so cheer her on and explain the timeline. The caption doesn't say what triggered her shedding, so don't name a cause. 6/6.",
+    "why_it_stitches": "(TT) 7.01M in 4.0d (1.75M/day), 104 comments. The biggest hair video this week by far. A patient showing real regrowth, so cheer her on and explain the timeline. The caption doesn't say what triggered her shedding, so don't name a cause. Now 4 days old, just past the rising window (a miss). 5/6.",
     "your_fit": "Grounded — \"A telogen phase is the resting phase. It lasts about four months\" and it's \"gonna get better on its own anyway\" (TT 32.8K, Sep 2023, https://www.tiktok.com/@drabby6/video/7283982955536665902). Your stress-shedding react is a ♥ follower magnet right now (IG 916K in 6.0d, https://www.instagram.com/p/Dg-QhemMmGT/), so this is part 2, not a repeat.",
     "angles": [
      "empathy-first: this is what regrowth looks like",
@@ -652,13 +652,13 @@
    "author": "@hadley.huber",
    "platform": "TT",
    "views": 2536676,
-   "age_days": 1.7,
+   "age_days": 2.7,
    "comments": 653,
    "url": "https://www.tiktok.com/@hadley.huber/video/7721439064276094221",
    "seed_topic": "dermatologist",
    "source": "feed",
    "verify": false,
-   "heat": 3,
+   "heat": 2,
    "claim": "'But seriously, pick the spray tan'",
    "viral": true,
    "comment_heat": false,
@@ -673,7 +673,7 @@
    },
    "pitch": {
     "the_claim": "Skip the real tan and get a spray tan.",
-    "why_it_stitches": "(TT) 2.54M in 1.7d (1.49M/day), 653 comments. Past 2.5M in under two days. She's right, so 'yes, and —' (no trigger to correct: the miss). It's December, so tie it to holiday-trip base tans. 5/6.",
+    "why_it_stitches": "(TT) 2.54M in 2.7d (940K/day), 653 comments. Passed 2.5M within two days of posting. She's right, so 'yes, and —' (no trigger to correct: the miss). It's December, so tie it to holiday-trip base tans. 5/6.",
     "your_fit": "Grounded — \"A base tan results in a two, maybe three SPF. It does not protect you against further sun damage. Use some fake tanner before you go on your vacation\" (TT 1.3M, Jan 2025, https://www.tiktok.com/@drabby6/video/7455079464796523807, reposted Dec 2025, 303K). A repeat needs a new angle: what's in a spray tan, and is it safe?",
     "angles": [
      "yes, and — a base tan is SPF 2 or 3",
@@ -687,7 +687,7 @@
    "author": "@r5fisf9dg1",
    "platform": "TT",
    "views": 2003179,
-   "age_days": 3.6,
+   "age_days": 4.6,
    "comments": 96,
    "url": "https://www.tiktok.com/@r5fisf9dg1/video/7720739813145513230",
    "seed_topic": "hair growth",
@@ -701,14 +701,14 @@
     "specific_claim": true,
     "her_lane": true,
     "trigger": "half-right",
-    "rising": true,
+    "rising": false,
     "big_enough": true,
     "punches_ok": true,
-    "score": 6
+    "score": 5
    },
    "pitch": {
     "the_claim": "Pumpkin seed oil every day regrew my hair.",
-    "why_it_stitches": "(TT) 2.00M in 3.6d (556K/day), 96 comments. Half-right: there's some data, but it's small, and a year of change can have other causes. 6/6.",
+    "why_it_stitches": "(TT) 2.00M in 4.6d (435K/day), 96 comments. Half-right: there's some data, but it's small, and a year of change can have other causes. Now past the 4-day rising window (a miss). 5/6.",
     "your_fit": "Grounded — \"rosemary oil, pumpkin seed oil, just using a little massager and massaging your scalp for four minutes a day. All of these actually have data to show that they can help regrow hair\" (TT 31.2K, Jun 2024, https://www.tiktok.com/@drabby6/video/7376793345521241387). And it can \"boost the effects of topical minoxidil\" (YT 20.4K, Mar 2026, https://www.youtube.com/watch?v=yJ4_IUmdBlM).",
     "angles": [
      "yes, and — pumpkin seed oil works best with minoxidil",
@@ -721,7 +721,7 @@
    "author": "@beauty.twist1",
    "platform": "TT",
    "views": 1346365,
-   "age_days": 2.7,
+   "age_days": 3.7,
    "comments": 462,
    "url": "https://www.tiktok.com/@beauty.twist1/video/7721093387675372839",
    "seed_topic": "haircare",
@@ -742,7 +742,7 @@
    },
    "pitch": {
     "the_claim": "Your hair is growing; you're just breaking it off every day.",
-    "why_it_stitches": "(TT) 1.35M in 2.7d (499K/day), 462 comments. Half-right: breakage is real, but thinning from the root is a different problem, and it needs a different fix. 6/6.",
+    "why_it_stitches": "(TT) 1.35M in 3.7d (364K/day), 462 comments. Half-right: breakage is real, but thinning from the root is a different problem, and it needs a different fix. 6/6.",
     "your_fit": "Grounded — \"breakage of the eyelashes and the hair is from everything we're putting on our eyelashes and our hair from mascara to dying hair to even using different products and heat as well as UV damage\" (TT 25.3K, May 2023, https://www.tiktok.com/@drabby6/video/7238641662518398250). How to tell breakage from hair loss needs your take.",
     "angles": [
      "breakage or hair loss? check the ends vs the roots",
@@ -755,7 +755,7 @@
    "author": "@month.of.mae.lm",
    "platform": "TT",
    "views": 1191493,
-   "age_days": 5.4,
+   "age_days": 6.4,
    "comments": 1514,
    "url": "https://www.tiktok.com/@month.of.mae.lm/video/7720089014396669197",
    "seed_topic": "hygiene",
@@ -776,7 +776,7 @@
    },
    "pitch": {
     "the_claim": "Soaping only your 'hot spots' is gross; soap everything.",
-    "why_it_stitches": "(TT) 1.19M in 5.4d (221K/day), 1,514 comments. Heavy comments (1.5K) and a claim you can correct: for dry skin and eczema, soap only where you need it is derm advice. Past the 4-day rising window (a miss). 5/6.",
+    "why_it_stitches": "(TT) 1.19M in 6.4d (186K/day), 1,514 comments. Heavy comments (1.5K) and a claim you can correct: for dry skin and eczema, soap only where you need it is derm advice. Past the 4-day rising window (a miss). 5/6.",
     "your_fit": "Grounded — \"When you're having a flare of eczema, the recommendation actually is to really only use soap under the areas you need to … armpits … and then just use water for everywhere else\" (TT 18.4K, May 2023, https://www.tiktok.com/@drabby6/video/7233117014745926958).",
     "angles": [
      "actually, derms recommend this: soap where it counts",
@@ -790,7 +790,7 @@
    "author": "@thebrainmaze",
    "platform": "TT",
    "views": 1097102,
-   "age_days": 4.0,
+   "age_days": 5.0,
    "comments": 124,
    "url": "https://www.tiktok.com/@thebrainmaze/video/7720598621078555924",
    "seed_topic": "melanoma",
@@ -811,7 +811,7 @@
    },
    "pitch": {
     "the_claim": "A harmless-looking mole can turn into melanoma, and here's what happens under the skin.",
-    "why_it_stitches": "(TT) 1.10M in 4.0d (274K/day), 124 comments. An explainer from a non-derm account, so add what to watch for. Ties to today's Nick Ferrari news. Past the 4-day rising window (a miss). 5/6.",
+    "why_it_stitches": "(TT) 1.10M in 5.0d (219K/day), 124 comments. An explainer from a non-derm account, so add what to watch for. Ties to today's Nick Ferrari news. Past the 4-day rising window (a miss). 5/6.",
     "your_fit": "Grounded — \"The ugly duckling is the mole that just doesn't look like all the others. Other concerning signs are a changing mole shape, size, color.\" (YT 1.8K, Feb 2026, https://www.youtube.com/watch?v=4SfgtGSYWQU).",
     "angles": [
      "yes, and — the ugly duckling sign",
@@ -859,7 +859,7 @@
    "author": "@gracellouisee",
    "platform": "TT",
    "views": 2687053,
-   "age_days": 6.5,
+   "age_days": 7.5,
    "comments": 735,
    "url": "https://www.tiktok.com/@gracellouisee/video/7719689733776968991",
    "seed_topic": "skincare",
@@ -880,7 +880,7 @@
    },
    "pitch": {
     "the_claim": "Carrot juice is skincare you drink.",
-    "why_it_stitches": "(TT) 2.69M in 6.5d (413K/day), 735 comments. Size-guaranteed. Half-right: diet matters, but a lot of carrot juice can turn skin orange. Past the 4-day rising window (a miss). 5/6.",
+    "why_it_stitches": "(TT) 2.69M in 7.5d (358K/day), 735 comments. Size-guaranteed. Half-right: diet matters, but a lot of carrot juice can turn skin orange. Past the 4-day rising window (a miss). 5/6.",
     "your_fit": "needs her take — carrot juice isn't in your transcripts. Adjacent: \"everyone said to eat a lot of carrots for the vitamin A\" (TT 26.6K, 2023, https://www.tiktok.com/@drabby6/video/7239490171559742762).",
     "angles": [
      "carrot juice for glow: what it really does to skin"
@@ -892,7 +892,7 @@
    "author": "@kalomantics",
    "platform": "TT",
    "views": 2421291,
-   "age_days": 3.4,
+   "age_days": 4.4,
    "comments": 314,
    "url": "https://www.tiktok.com/@kalomantics/video/7720813564654619943",
    "seed_topic": "haircare",
@@ -906,14 +906,14 @@
     "specific_claim": false,
     "her_lane": true,
     "trigger": "",
-    "rising": true,
+    "rising": false,
     "big_enough": true,
     "punches_ok": true,
-    "score": 4
+    "score": 3
    },
    "pitch": {
     "the_claim": "The sisters' haircare brand works.",
-    "why_it_stitches": "(TT) 2.42M in 3.4d (712K/day), 314 comments. Size-guaranteed. Borderline lane: a family brand plug with no hair claim in the caption. 4/6.",
+    "why_it_stitches": "(TT) 2.42M in 4.4d (550K/day), 314 comments. Size-guaranteed. Borderline lane: a family brand plug with no hair claim in the caption. Past the 4-day rising window. 3/6.",
     "your_fit": "needs her take — depends on the product claim.",
     "angles": [
      "watch first — only if there's a hair claim"
@@ -925,7 +925,7 @@
    "author": "@ahegehshxgeuwj",
    "platform": "TT",
    "views": 1943885,
-   "age_days": 5.7,
+   "age_days": 6.7,
    "comments": 554,
    "url": "https://www.tiktok.com/@ahegehshxgeuwj/video/7719972457473477911",
    "seed_topic": "skincare",
@@ -946,7 +946,7 @@
    },
    "pitch": {
     "the_claim": "Tretinoin does more than the trendy brand.",
-    "why_it_stitches": "(TT) 1.94M in 5.7d (341K/day), 554 comments. Size-guaranteed. A short joke tagged tretinoin and Rhode; the comparison is implied, not stated. Watch first. Past the 4-day rising window (a miss). 4/6.",
+    "why_it_stitches": "(TT) 1.94M in 6.7d (290K/day), 554 comments. Size-guaranteed. A short joke tagged tretinoin and Rhode; the comparison is implied, not stated. Watch first. Past the 4-day rising window (a miss). 4/6.",
     "your_fit": "Grounded adjacent — tretinoin takes a slow start: every three nights for the first month (TT 60.7K, Jan 2026, https://www.tiktok.com/@drabby6/video/7594637643825057055).",
     "angles": [
      "prescription vs pretty packaging: what each one does"
@@ -991,7 +991,7 @@
    "author": "@thisisalulaa",
    "platform": "TT",
    "views": 1704452,
-   "age_days": 4.0,
+   "age_days": 5.0,
    "comments": 311,
    "url": "https://www.tiktok.com/@thisisalulaa/video/7720211248389967122",
    "seed_topic": "skincare",
@@ -1012,7 +1012,7 @@
    },
    "pitch": {
     "the_claim": "Use these products to lighten your body skin.",
-    "why_it_stitches": "(TT) 1.70M in 4.0d (426K/day), 311 comments. Size-guaranteed. Borderline: tagged #bleachingbadan (body bleaching). Products aren't named; if it's an unregulated lightener, that's a safety story. Watch first. Past the 4-day rising window (a miss). 5/6.",
+    "why_it_stitches": "(TT) 1.70M in 5.0d (341K/day), 311 comments. Size-guaranteed. Borderline: tagged #bleachingbadan (body bleaching). Products aren't named; if it's an unregulated lightener, that's a safety story. Watch first. Past the 4-day rising window (a miss). 5/6.",
     "your_fit": "needs her take — skin-lightening safety isn't in your transcripts.",
     "angles": [
      "body bleaching products: what to check before you buy"
@@ -1059,7 +1059,7 @@
    "author": "@gloriresta",
    "platform": "TT",
    "views": 1576830,
-   "age_days": 4.5,
+   "age_days": 5.5,
    "comments": 2083,
    "url": "https://www.tiktok.com/@gloriresta/video/7720421737732558110",
    "seed_topic": "hygiene",
@@ -1080,7 +1080,7 @@
    },
    "pitch": {
     "the_claim": "Teaching hygiene is hard for single dads.",
-    "why_it_stitches": "(TT) 1.58M in 4.5d (350K/day), 2,083 comments. Size-guaranteed. Borderline lane: parenting/hygiene with 2K comments and no skin claim. Past the 4-day rising window (a miss). 3/6.",
+    "why_it_stitches": "(TT) 1.58M in 5.5d (287K/day), 2,083 comments. Size-guaranteed. Borderline lane: parenting/hygiene with 2K comments and no skin claim. Past the 4-day rising window (a miss). 3/6.",
     "your_fit": "needs her take — body care for kids isn't in your transcripts.",
     "angles": [
      "the 3 body care basics I'd teach any kid"
@@ -1092,7 +1092,7 @@
    "author": "@kierslynnwright",
    "platform": "TT",
    "views": 1321622,
-   "age_days": 2.6,
+   "age_days": 3.6,
    "comments": 59,
    "url": "https://www.tiktok.com/@kierslynnwright/video/7720743781661822238",
    "seed_topic": "hair growth",
@@ -1113,7 +1113,7 @@
    },
    "pitch": {
     "the_claim": "Look at a year of hair regrowth.",
-    "why_it_stitches": "(TT) 1.32M in 2.6d (508K/day), 59 comments. Size-guaranteed. Tagged hair loss; no cause or treatment named. Watch first. 5/6.",
+    "why_it_stitches": "(TT) 1.32M in 3.6d (367K/day), 59 comments. Size-guaranteed. Tagged hair loss; no cause or treatment named. Watch first. 5/6.",
     "your_fit": "Grounded adjacent — the regrowth options with data (TT 31.2K, Jun 2024, https://www.tiktok.com/@drabby6/video/7376793345521241387).",
     "angles": [
      "empathy-first: what a year of regrowth takes"
@@ -1125,7 +1125,7 @@
    "author": "@drshannonctrotter",
    "platform": "TT",
    "views": 1314686,
-   "age_days": 4.6,
+   "age_days": 5.6,
    "comments": 35,
    "url": "https://www.tiktok.com/@drshannonctrotter/video/7720362593314999583",
    "seed_topic": "melanoma",
@@ -1146,7 +1146,7 @@
    },
    "pitch": {
     "the_claim": "Not every spot needs a biopsy, and not every cancer looks scary.",
-    "why_it_stitches": "(TT) 1.31M in 4.6d (286K/day), 35 comments. Size-guaranteed. Fellow derm being correct, so 'yes, and —'. Past the 4-day rising window (a miss). 4/6.",
+    "why_it_stitches": "(TT) 1.31M in 5.6d (235K/day), 35 comments. Size-guaranteed. Fellow derm being correct, so 'yes, and —'. Past the 4-day rising window (a miss). 4/6.",
     "your_fit": "Grounded — the ugly duckling sign (YT 1.8K, Feb 2026, https://www.youtube.com/watch?v=4SfgtGSYWQU).",
     "angles": [
      "yes, and — what makes me reach for the biopsy kit"
@@ -1224,7 +1224,7 @@
    "author": "@andreeuhbc",
    "platform": "TT",
    "views": 1197372,
-   "age_days": 3.4,
+   "age_days": 4.4,
    "comments": 1419,
    "url": "https://www.tiktok.com/@andreeuhbc/video/7720838219067182367",
    "seed_topic": "skincare",
@@ -1238,14 +1238,14 @@
     "specific_claim": true,
     "her_lane": true,
     "trigger": "surprising",
-    "rising": true,
+    "rising": false,
     "big_enough": true,
     "punches_ok": true,
-    "score": 6
+    "score": 5
    },
    "pitch": {
     "the_claim": "Diaper cream is the secret to glowing skin.",
-    "why_it_stitches": "(TT) 1.20M in 3.4d (352K/day), 1,419 comments. Size-guaranteed. Surprising because you agree, with limits. She links a product. Rides the barrier theme. 6/6.",
+    "why_it_stitches": "(TT) 1.20M in 4.4d (272K/day), 1,419 comments. Size-guaranteed. Surprising because you agree, with limits. She links a product. Rides the barrier theme. Past the 4-day rising window (a miss). 5/6.",
     "your_fit": "Grounded — \"It sounds crazy to put this stuff on your face, but there is a reason we put it on our baby's bottoms\" (TT 56.8K, 2024, https://www.tiktok.com/@drabby6/video/7401274994967235882).",
     "angles": [
      "yes, and — it's for irritation, not for glow"
@@ -1257,7 +1257,7 @@
    "author": "@poojajain2282",
    "platform": "TT",
    "views": 1184852,
-   "age_days": 2.2,
+   "age_days": 3.2,
    "comments": 647,
    "url": "https://www.tiktok.com/@poojajain2282/video/7721271508429016334",
    "seed_topic": "glowy skin",
@@ -1278,7 +1278,7 @@
    },
    "pitch": {
     "the_claim": "If it still glows after 20 minutes, the formula is good.",
-    "why_it_stitches": "(TT) 1.18M in 2.2d (539K/day), 647 comments. Size-guaranteed. Half-right: glow isn't the same as a better moisturizer. 6/6.",
+    "why_it_stitches": "(TT) 1.18M in 3.2d (370K/day), 647 comments. Size-guaranteed. Half-right: glow isn't the same as a better moisturizer. 6/6.",
     "your_fit": "needs her take on this pair. Adjacent: \"Face wash is a step you can save money.\" (YT, Feb 2026)",
     "angles": [
      "yes, and — what to compare besides glow"
@@ -1290,7 +1290,7 @@
    "author": "@lorenromero__",
    "platform": "TT",
    "views": 1184471,
-   "age_days": 4.9,
+   "age_days": 5.9,
    "comments": 1222,
    "url": "https://www.tiktok.com/@lorenromero__/video/7719899616208080142",
    "seed_topic": "hair growth",
@@ -1311,7 +1311,7 @@
    },
    "pitch": {
     "the_claim": "This shampoo keeps my scalp clean.",
-    "why_it_stitches": "(TT) 1.18M in 4.9d (242K/day), 1,222 comments. Size-guaranteed. A product plug in Spanish. Past the 4-day rising window (a miss). 4/6.",
+    "why_it_stitches": "(TT) 1.18M in 5.9d (201K/day), 1,222 comments. Size-guaranteed. A product plug in Spanish. Past the 4-day rising window (a miss). 4/6.",
     "your_fit": "Grounded adjacent — your dandruff mistakes (TT 4.2M, 2025, an ad, https://www.tiktok.com/@drabby6/video/7498499262033022238).",
     "angles": [
      "scalp care: how often to shampoo"
@@ -1389,7 +1389,7 @@
    "author": "@lifewithmils",
    "platform": "TT",
    "views": 1019492,
-   "age_days": 6.8,
+   "age_days": 7.8,
    "comments": 410,
    "url": "https://www.tiktok.com/@lifewithmils/video/7719185602469448980",
    "seed_topic": "skincare",
@@ -1410,7 +1410,7 @@
    },
    "pitch": {
     "the_claim": "Histamine intolerance is behind your acne.",
-    "why_it_stitches": "(TT) 1.02M in 6.8d (150K/day), 410 comments. Size-guaranteed. The diet claim is implied by hashtags. Past the 4-day rising window (a miss). 5/6.",
+    "why_it_stitches": "(TT) 1.02M in 7.8d (131K/day), 410 comments. Size-guaranteed. The diet claim is implied by hashtags. Past the 4-day rising window (a miss). 5/6.",
     "your_fit": "needs her take — histamine and acne isn't in your transcripts.",
     "angles": [
      "acne and diet: what the evidence says"
@@ -1457,13 +1457,13 @@
    "author": "@katiskorb",
    "platform": "TT",
    "views": 585452,
-   "age_days": 1.6,
+   "age_days": 2.6,
    "comments": 162,
    "url": "https://www.tiktok.com/@katiskorb/video/7721116435396726055",
    "seed_topic": "hygiene",
    "source": "feed",
    "verify": false,
-   "heat": 2,
+   "heat": 1,
    "claim": "Deodorant haul: 'this is your sign' (German)",
    "viral": true,
    "comment_heat": false,
@@ -1478,7 +1478,7 @@
    },
    "pitch": {
     "the_claim": "Buy these deodorants if you smell.",
-    "why_it_stitches": "(TT) 585K in 1.6d (366K/day), 162 comments. Size-guaranteed pace. Borderline: a body odor haul in German. 3/6.",
+    "why_it_stitches": "(TT) 585K in 2.6d (225K/day), 162 comments. Size-guaranteed pace. Borderline: a body odor haul in German. 3/6.",
     "your_fit": "Grounded — your body odor tips: antiperspirant at night (TT 60.6K, 2024, https://www.tiktok.com/@drabby6/video/7415391345524641067).",
     "angles": [
      "antiperspirant at night: why it works better"
@@ -1525,7 +1525,7 @@
    "author": "@camonatips",
    "platform": "TT",
    "views": 920417,
-   "age_days": 3.6,
+   "age_days": 4.6,
    "comments": 64,
    "url": "https://www.tiktok.com/@camonatips/video/7720361450765585670",
    "seed_topic": "hygiene",
@@ -1543,7 +1543,7 @@
    "author": "@thebodyytemple",
    "platform": "TT",
    "views": 834767,
-   "age_days": 4.3,
+   "age_days": 5.3,
    "comments": 99,
    "url": "https://www.tiktok.com/@thebodyytemple/video/7720507844121972020",
    "seed_topic": "barrierrepair",
@@ -1564,7 +1564,7 @@
    },
    "pitch": {
     "the_claim": "Pick barrier creams by ingredients, not feel.",
-    "why_it_stitches": "(TT) 835K in 4.3d (194K/day), 99 comments. Size-guaranteed pace. Correct, so 'yes, and —'. Rides the barrier theme. Past the 4-day rising window (a miss). 4/6.",
+    "why_it_stitches": "(TT) 835K in 5.3d (158K/day), 99 comments. At guarantee pace when first scraped (no new count since Dec 21). Correct, so 'yes, and —'. Rides the barrier theme. Past the 4-day rising window (a miss). 4/6.",
     "your_fit": "Grounded — zinc oxide barrier cream for a damaged barrier (YT 875K, Jan 2026, https://www.youtube.com/watch?v=O89tEJyLRQo).",
     "angles": [
      "yes, and — the three ingredients I look for"
@@ -1576,7 +1576,7 @@
    "author": "@tavbeans",
    "platform": "TT",
    "views": 805152,
-   "age_days": 4.9,
+   "age_days": 5.9,
    "comments": 432,
    "url": "https://www.tiktok.com/@tavbeans/video/7720279399735528743",
    "seed_topic": "haircare",
@@ -1597,7 +1597,7 @@
    },
    "pitch": {
     "the_claim": "You can transform your hair.",
-    "why_it_stitches": "(TT) 805K in 4.9d (164K/day), 432 comments. Size-guaranteed pace. A series (a follower-magnet format). The steps aren't in the caption; watch first. Past the 4-day rising window (a miss). 4/6.",
+    "why_it_stitches": "(TT) 805K in 5.9d (136K/day), 432 comments. At guarantee pace when first scraped (no new count since Dec 21). A series (a follower-magnet format). The steps aren't in the caption; watch first. Past the 4-day rising window (a miss). 4/6.",
     "your_fit": "needs her take — depends on the routine shown.",
     "angles": [
      "yes, and — the derm version of a hair reset"
@@ -1609,7 +1609,7 @@
    "author": "@isabellakatee",
    "platform": "TT",
    "views": 736176,
-   "age_days": 4.6,
+   "age_days": 5.6,
    "comments": 187,
    "url": "https://www.tiktok.com/@isabellakatee/video/7720372507219397927",
    "seed_topic": "haircare",
@@ -1630,7 +1630,7 @@
    },
    "pitch": {
     "the_claim": "Here's how to get soft, shiny hair.",
-    "why_it_stitches": "(TT) 736K in 4.6d (160K/day), 187 comments. Size-guaranteed pace. Borderline: hair care and styling, no health claim. Watch first. Past the 4-day rising window (a miss). 3/6.",
+    "why_it_stitches": "(TT) 736K in 5.6d (131K/day), 187 comments. At guarantee pace when first scraped (no new count since Dec 21). Borderline: hair care and styling, no health claim. Watch first. Past the 4-day rising window (a miss). 3/6.",
     "your_fit": "Grounded adjacent — conditioner \"on the ends and the middle of the hair only\" (TT 1.7M, Nov 2025, https://www.tiktok.com/@drabby6/video/7567865858580647198).",
     "angles": [
      "soft hair starts with where you put conditioner"
@@ -1642,7 +1642,7 @@
    "author": "@drdustinportela",
    "platform": "TT",
    "views": 652764,
-   "age_days": 2.7,
+   "age_days": 3.7,
    "comments": 561,
    "url": "https://www.tiktok.com/@drdustinportela/video/7720707325266300191",
    "seed_topic": "dermatologist",
@@ -1663,7 +1663,7 @@
    },
    "pitch": {
     "the_claim": "Oozing the day after a CO2 laser is normal; don't pick.",
-    "why_it_stitches": "(TT) 653K in 2.7d (242K/day), 561 comments. Size-guaranteed pace. Fellow derm documenting his own recovery, so cheer and add. 6/6.",
+    "why_it_stitches": "(TT) 653K in 3.7d (176K/day), 561 comments. At guarantee pace when first scraped (no new count since Dec 21). Fellow derm documenting his own recovery, so cheer and add. 6/6.",
     "your_fit": "needs her take — CO2 laser aftercare isn't in your transcripts.",
     "angles": [
      "yes, and — what laser recovery really looks like"
@@ -1675,7 +1675,7 @@
    "author": "@spobloo",
    "platform": "TT",
    "views": 538917,
-   "age_days": 2.7,
+   "age_days": 3.7,
    "comments": 377,
    "url": "https://www.tiktok.com/@spobloo/video/7721094244320038157",
    "seed_topic": "hygiene",
@@ -1693,7 +1693,7 @@
    "author": "@productswithlanie",
    "platform": "TT",
    "views": 508184,
-   "age_days": 3.5,
+   "age_days": 4.5,
    "comments": 669,
    "url": "https://www.tiktok.com/@productswithlanie/video/7720771595924475149",
    "seed_topic": "hygiene",
@@ -1707,14 +1707,14 @@
     "specific_claim": false,
     "her_lane": true,
     "trigger": "",
-    "rising": true,
+    "rising": false,
     "big_enough": false,
     "punches_ok": true,
-    "score": 3
+    "score": 2
    },
    "pitch": {
     "the_claim": "Peppermint body care for the cold months.",
-    "why_it_stitches": "(TT) 508K in 3.5d (145K/day), 669 comments. Size-guaranteed pace. Borderline: a body care haul with no claim. 3/6.",
+    "why_it_stitches": "(TT) 508K in 4.5d (113K/day), 669 comments. At guarantee pace when first scraped (no new count since Dec 21). Borderline: a body care haul with no claim. 3/6.",
     "your_fit": "needs her take — depends on the products.",
     "angles": [
      "winter showers: what dries out your skin"
@@ -1759,7 +1759,7 @@
    "author": "@dermangelo",
    "platform": "TT",
    "views": 454812,
-   "age_days": 1.8,
+   "age_days": 2.8,
    "comments": 357,
    "url": "https://www.tiktok.com/@dermangelo/video/7721038733306367263",
    "seed_topic": "dermatologist",
@@ -1780,7 +1780,7 @@
    },
    "pitch": {
     "the_claim": "Santa's skincare routine, rated.",
-    "why_it_stitches": "(TT) 455K in 1.8d (253K/day), 357 comments. Size-guaranteed pace. A fellow derm's holiday react format. No claim in the caption. 4/6.",
+    "why_it_stitches": "(TT) 455K in 2.8d (162K/day), 357 comments. At guarantee pace when first scraped (no new count since Dec 21). A fellow derm's holiday react format. No claim in the caption. 4/6.",
     "your_fit": "needs her take — a format to borrow more than a stitch.",
     "angles": [
      "borrow it: rate Mrs. Claus's routine"
@@ -1792,7 +1792,7 @@
    "author": "@bykristinanguyen",
    "platform": "TT",
    "views": 447466,
-   "age_days": 2.4,
+   "age_days": 3.4,
    "comments": 105,
    "url": "https://www.tiktok.com/@bykristinanguyen/video/7721178536953810177",
    "seed_topic": "skincare",
@@ -1813,7 +1813,7 @@
    },
    "pitch": {
     "the_claim": "Double cleansing cleared my acne bumps.",
-    "why_it_stitches": "(TT) 447K in 2.4d (186K/day), 105 comments. Size-guaranteed pace. Half-right: it removes makeup well, but it isn't an acne treatment. 5/6.",
+    "why_it_stitches": "(TT) 447K in 3.4d (132K/day), 105 comments. At guarantee pace when first scraped (no new count since Dec 21). Half-right: it removes makeup well, but it isn't an acne treatment. 5/6.",
     "your_fit": "Grounded — double cleansing is \"basically removing the makeup first and then just cleansing with a regular cleanser\" (YT 18.3K, 2024, https://www.youtube.com/watch?v=ppL_xPWb1ps).",
     "angles": [
      "double cleansing: who needs it, who doesn't"
@@ -1858,7 +1858,7 @@
    "author": "@kareemelhagemd",
    "platform": "TT",
    "views": 400330,
-   "age_days": 2.3,
+   "age_days": 3.3,
    "comments": 579,
    "url": "https://www.tiktok.com/@kareemelhagemd/video/7721218220274748703",
    "seed_topic": "tretinoin",
@@ -1879,7 +1879,7 @@
    },
    "pitch": {
     "the_claim": "Tretinoin needs SPF, believe me.",
-    "why_it_stitches": "(TT) 400K in 2.3d (174K/day), 579 comments. Size-guaranteed pace. A fellow doctor; 579 comments. The claim isn't in the caption; watch first. 4/6.",
+    "why_it_stitches": "(TT) 400K in 3.3d (121K/day), 579 comments. At guarantee pace when first scraped (no new count since Dec 21). A fellow doctor; 579 comments. The claim isn't in the caption; watch first. 4/6.",
     "your_fit": "Grounded adjacent — the tretinoin ramp-up (TT 60.7K, Jan 2026, https://www.tiktok.com/@drabby6/video/7594637643825057055).",
     "angles": [
      "yes, and — tretinoin plus SPF, every morning"
@@ -1926,7 +1926,7 @@
    "author": "@farangizdavronova_",
    "platform": "TT",
    "views": 198865,
-   "age_days": 1.9,
+   "age_days": 2.9,
    "comments": 69,
    "url": "https://www.tiktok.com/@farangizdavronova_/video/7721374335264443668",
    "seed_topic": "skincare",
@@ -1944,7 +1944,7 @@
    "author": "@sydneyychambers",
    "platform": "TT",
    "views": 164953,
-   "age_days": 1.4,
+   "age_days": 2.4,
    "comments": 23,
    "url": "https://www.tiktok.com/@sydneyychambers/video/7721560464500477198",
    "seed_topic": "melanoma",
@@ -1965,7 +1965,7 @@
    },
    "pitch": {
     "the_claim": "Melanoma runs in my family (and she's tagged tanning and sunburn).",
-    "why_it_stitches": "(TT) 165K in 1.4d (118K/day), 23 comments. Size-guaranteed pace. A makeup video, but the tags mix family melanoma with tanning. 4/6.",
+    "why_it_stitches": "(TT) 165K in 2.4d (69K/day), 23 comments. At guarantee pace when first scraped (no new count since Dec 21). A makeup video, but the tags mix family melanoma with tanning. 4/6.",
     "your_fit": "Grounded — your skin cancer risk list: numerous moles, sun exposure or sunburn history (YT 1.8K, Feb 2026, https://www.youtube.com/watch?v=4SfgtGSYWQU).",
     "angles": [
      "family history of melanoma? when to start skin checks"
@@ -2010,7 +2010,7 @@
    "author": "@kaylaryan",
    "platform": "TT",
    "views": 120008,
-   "age_days": 1.7,
+   "age_days": 2.7,
    "comments": 188,
    "url": "https://www.tiktok.com/@kaylaryan/video/7721473169026059551",
    "seed_topic": "haircare",
@@ -2031,7 +2031,7 @@
    },
    "pitch": {
     "the_claim": "Which hair products are worth keeping.",
-    "why_it_stitches": "(TT) 120K in 1.7d (70.6K/day), 188 comments. Size-guaranteed pace. Borderline: a UGC product declutter, no health claim. Under a day old. 3/6.",
+    "why_it_stitches": "(TT) 120K in 2.7d (70.6K/day), 188 comments. At guarantee pace when first scraped (no new count since Dec 21). Borderline: a UGC product declutter, no health claim. 3/6.",
     "your_fit": "needs her take — depends on the products.",
     "angles": [
      "the 3 hair products I'd never throw out"
@@ -2043,7 +2043,7 @@
    "author": "@itsnotme.oops",
    "platform": "TT",
    "views": 71337,
-   "age_days": 0.1,
+   "age_days": 1.1,
    "comments": 76,
    "url": "https://www.tiktok.com/@itsnotme.oops/video/7721664572452654349",
    "seed_topic": "skincare",
@@ -2064,7 +2064,7 @@
    },
    "pitch": {
     "the_claim": "Kids need a skincare routine too.",
-    "why_it_stitches": "(TT) 71.3K in 0.1d, 76 comments. Size-guaranteed pace. Only hours old, so the pace number is shaky. A kids' skincare brand tag. 4/6.",
+    "why_it_stitches": "(TT) 71.3K in 0.1d, 76 comments. At guarantee pace when first scraped (no new count since Dec 21). Hours old when scraped; no new count since, so the pace is a guess. A kids' skincare brand tag. 4/6.",
     "your_fit": "Grounded — to a 10-year-old asking for retinol: \"I think you're a little bit too young to be using retinol\" (YT 4.3K, Jan 2024, https://www.youtube.com/watch?v=NrsoWuWzbMg).",
     "angles": [
      "what a kid's skincare routine should actually be"
@@ -2076,12 +2076,12 @@
  "news": [
   {
    "headline": "Nick Ferrari's makeup team spotted his skin cancer",
-   "summary": "The UK broadcaster said today on This Morning that the makeup team noticed a mark that had been growing for weeks. He hoped it was a skin tag or an age spot; his doctor said cancer, and it was cut out. The type wasn't named.",
+   "summary": "The UK broadcaster said on This Morning that the makeup team noticed a mark that had been growing for weeks. He hoped it was a skin tag or an age spot; his doctor said cancer, and it was cut out. The type wasn't named.",
    "her_angle": "who sees your skin most? your stylist and makeup artist",
    "source": "Brit Brief",
    "url": "https://britbrief.co.uk/health/oncology/nick-ferrari-reveals-skin-cancer-after-makeup-teams-advice.html",
    "published": "Dec 22, 2026",
-   "age_days": 0,
+   "age_days": 1,
    "verify": true
   },
   {
@@ -2091,17 +2091,7 @@
    "source": "NPR (via Connecticut Public)",
    "url": "https://www.ctpublic.org/2026-12-21/social-media-loves-facial-estrogen-cream-dermatologists-are-more-cautious",
    "published": "Dec 21, 2026",
-   "age_days": 1,
-   "verify": true
-  },
-  {
-   "headline": "FDA approves Galleri, the first multi-cancer screening blood test",
-   "summary": "It's cleared for adults 50 and older. It caught about 32–35% of cancers in two large studies, with false positives under 0.3%. Doctors say it adds to standard screening and doesn't replace it. Patients may ask if they can skip other checks.",
-   "her_angle": "had the cancer blood test? you still need skin checks",
-   "source": "Healio",
-   "url": "https://www.healio.com/news/hematology-oncology/20261215/galleri-wins-landmark-fda-approval-as-first-multicancer-blood-test-for-adults-over-50",
-   "published": "Dec 15, 2026",
-   "age_days": 7,
+   "age_days": 2,
    "verify": true
   }
  ]
